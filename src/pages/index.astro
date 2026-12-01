@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PumpReminderForm from '../components/PumpReminderForm.astro';
-import TownMap from '../components/TownMap.astro';
 import { getCollection } from 'astro:content';
 
 const allTowns = await getCollection('towns');
@@ -99,7 +98,7 @@ const schema = [
     </div>
   </section>
 
-  <!-- Town map -->
+  <!-- Towns -->
   <section class="px-4 py-12">
     <div class="max-w-5xl mx-auto">
       <h2 class="font-bold text-gray-900 mb-1">Pick your town</h2>
@@ -107,9 +106,7 @@ const schema = [
         Each town page has its Board of Health details, any local septic rules, and the contractors who work there.
       </p>
 
-      <TownMap towns={towns} />
-
-      <ul class="mt-8 columns-2 sm:columns-3 md:columns-4 gap-x-8 text-sm">
+      <ul class="columns-2 sm:columns-3 md:columns-4 gap-x-8 text-sm">
         {towns.map(t => (
           <li class="py-1 break-inside-avoid flex items-baseline justify-between gap-2 border-b border-earth-100">
             <a href={`/towns/${t.slug}/`} class="font-medium text-forest-700 hover:underline">{t.name}</a>
