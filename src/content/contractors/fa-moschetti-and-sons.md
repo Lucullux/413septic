@@ -16,13 +16,32 @@ services:
   - title-5-inspection
   - new-system-installation
 townsServed:
-  - sunderland
-  - deerfield
-  - whately
-  - montague
-  - leverett
-  - shutesbury
+  - ashfield
+  - bernardston
+  - buckland
+  - charlemont
+  - colrain
   - conway
+  - deerfield
+  - erving
+  - gill
+  - greenfield
+  - hawley
+  - heath
+  - leverett
+  - leyden
+  - monroe
+  - montague
+  - new-salem
+  - northfield
+  - orange
+  - rowe
+  - shelburne
+  - shutesbury
+  - sunderland
+  - warwick
+  - wendell
+  - whately
 licensedIn: []
 description: null
 longDescription: |

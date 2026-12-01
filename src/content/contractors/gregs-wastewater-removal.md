@@ -15,13 +15,32 @@ services:
   - septic-pumping
   - title-5-inspection
 townsServed:
-  - gill
-  - montague
-  - greenfield
-  - deerfield
-  - northfield
+  - ashfield
   - bernardston
+  - buckland
+  - charlemont
+  - colrain
+  - conway
+  - deerfield
+  - erving
+  - gill
+  - greenfield
+  - hawley
+  - heath
+  - leverett
   - leyden
+  - monroe
+  - montague
+  - new-salem
+  - northfield
+  - orange
+  - rowe
+  - shelburne
+  - shutesbury
+  - sunderland
+  - warwick
+  - wendell
+  - whately
 licensedIn: []
 description: null
 longDescription: |

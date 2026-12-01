@@ -13,19 +13,23 @@ website: "https://petershamsanitaryservice.com"
 email: null
 services:
   - septic-pumping
-  - title-5-inspection
+  - septic-inspection
+  - baffle-repair
+  - effluent-filter-cleaning
+  - tank-lid-riser-installation
+  - emergency-service
 townsServed:
   - new-salem
   - orange
+  - shutesbury
   - warwick
   - wendell
-  - erving
 licensedIn: []
 description: null
 longDescription: |
-  Petersham Sanitary Service is based in Petersham - technically just over the Worcester County line - but serves five Franklin County towns including New Salem and Shutesbury. Their work covers septic pumping and Title 5 inspections.
+  Petersham Sanitary Service is a third-generation, family-owned septic pumping company that has served the Quabbin region for over 60 years. Their services include septic and tight tank pumping, scheduled maintenance, riser installation, baffle repair, filter maintenance and annual inspections, plus grease trap service for businesses.
 
-  For homeowners in the southeastern corner of Franklin County, where the town centers are sparse and local contractors are few, Petersham Sanitary provides accessible coverage that Greenfield-based companies may be slower to reach.
+  Petersham is just over the line in Worcester County. The towns they list in their service area include Orange, New Salem, Shutesbury, Warwick and Wendell. Office hours are Monday through Friday, 9 to 5, and emergency service is available.
 photos: null
 emergencyService: false
 portableToilets: false
