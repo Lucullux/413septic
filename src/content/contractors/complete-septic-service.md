@@ -14,37 +14,29 @@ email: null
 services:
   - septic-pumping
   - title-5-inspection
-  - effluent-filter-cleaning
-  - pump-replacement
+  - new-system-installation
   - emergency-service
 townsServed:
-  - montague
-  - greenfield
-  - northfield
-  - bernardston
-  - gill
-  - deerfield
-  - orange
-  - erving
+  - shutesbury
 licensedIn: []
 description: null
 longDescription: |
-  Complete Septic Service LLC is a locally owned septic company based in Belchertown that handles septic pumping, maintenance, repair and installation.
+  Complete Septic Service LLC is a septic company on Jabish Street in Belchertown that handles septic pumping and maintenance, Title 5 inspections for home sales, new system installations and repairs on failed or aging systems, for both homes and businesses.
 
-  Belchertown is in Hampshire County, south of Franklin County. We have not confirmed which Franklin County towns they travel to, so ask about your town when you call.
+  Their published service area is centered on Belchertown and nearby Hampshire County towns and includes Shutesbury. Office hours are Monday through Friday, 7 AM to 6 PM, and emergency service is available.
 photos: null
 emergencyService: false
 portableToilets: false
 soilEvaluator: false
-titleVInspector: false
+titleVInspector: true
 specialties: null
 sources:
   - google-maps
   - yelp
   - angi
 multiSourceVerified: false
-flagged: true
-flagNotes: "Based in Belchertown (Hampshire County). Franklin County coverage has not been confirmed - call before relying on this listing."
-status: needs-phone-verification
+flagged: false
+flagNotes: "Based in Belchertown (Hampshire County). Shutesbury is the only Franklin County town named in their published service area - ask about other towns."
+status: active
 lastVerified: null
 ---

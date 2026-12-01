@@ -5,33 +5,55 @@ tier: free
 location: "Hadley"
 county: hampshire
 inCounty: false
-yearsInBusiness: null
-established: null
+yearsInBusiness: 76
+established: 1950
 owner: null
-phone: "(413) 259-8170"
-website: null
+phone: "(413) 549-5396"
+website: "https://karlssitework.com"
 email: null
 services:
-  - system-replacement
   - new-system-installation
-  - leach-field-repair
-  - perc-test
+  - mound-system
+  - septic-pumping
+  - septic-system-design
+  - septic-inspection
+  - pipe-repair
+  - emergency-service
 townsServed:
-  - shelburne
-  - buckland
   - ashfield
+  - bernardston
+  - buckland
+  - charlemont
+  - colrain
   - conway
   - deerfield
+  - erving
+  - gill
+  - greenfield
+  - hawley
+  - heath
+  - leverett
+  - leyden
+  - monroe
+  - montague
+  - new-salem
+  - northfield
+  - orange
+  - rowe
+  - shelburne
+  - shutesbury
   - sunderland
+  - warwick
+  - wendell
   - whately
 licensedIn: []
 description: null
 longDescription: |
-  Karl's Excavating Inc. is an excavation contractor on River Drive in Hadley, listed in public business directories under septic tanks and systems.
+  Karl's Excavating is a family-owned site work company on River Drive in Hadley that has served the Pioneer Valley since 1950. Their septic work covers system installation, including drywells, leach galleys, tight tanks, pressure systems, raised systems and infiltrator systems, plus septic pumping, repairs, and design and inspection.
 
-  Hadley is just south of Franklin County. The services and towns shown on this page have not been confirmed with the business, so ask about your town and your project when you call.
+  They are certified to install Presby and Geo-Flow systems and offer 24-hour emergency service. They also handle water lines, sewer lines and drainage work.
 photos: null
-emergencyService: false
+emergencyService: true
 portableToilets: false
 soilEvaluator: false
 titleVInspector: false
@@ -39,8 +61,8 @@ specialties: null
 sources:
   - google-maps
 multiSourceVerified: false
-flagged: true
-flagNotes: "Based in Hadley (Hampshire County). Franklin County coverage has not been confirmed - call before relying on this listing."
+flagged: false
+flagNotes: "Based in Hadley (Hampshire County). They describe their service area as the Pioneer Valley, and their business listing says Hampshire and Franklin Counties."
 status: active
 lastVerified: null
 ---

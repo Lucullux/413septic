@@ -5,34 +5,24 @@ tier: free
 location: "Ashfield"
 county: franklin
 inCounty: true
-yearsInBusiness: null
-established: null
+yearsInBusiness: 46
+established: 1980
 owner: null
 phone: "(413) 628-4771"
-website: null
+website: "https://harrisandgray.com"
 email: null
 services:
-  - system-replacement
   - new-system-installation
-  - perc-test
-  - septic-system-design
-  - leach-field-repair
+  - system-replacement
 townsServed:
   - ashfield
-  - deerfield
-  - sunderland
-  - whately
-  - montague
   - greenfield
-  - leverett
-  - shutesbury
-  - conway
 licensedIn: []
 description: null
 longDescription: |
-  Harris & Gray Excavating & Concrete Foundations is based on Main Street in Ashfield and, according to its business listing, has worked in the Pioneer Valley for over 30 years. Its listed work includes trucking, bulldozing and excavation.
+  Harris & Gray Excavating & Concrete Foundations has been a local excavating and concrete contractor since 1980, with its office on Main Street in Ashfield. Their work includes septic system installation and repair, excavation and site preparation, concrete foundations, driveways and trucking.
 
-  The septic services and towns shown on this page have not been confirmed with the business. Call to ask what septic work they take on and whether they cover your town.
+  The service areas they name are Ashfield, Greenfield and Cummington, so ask whether they cover your town if you are elsewhere.
 photos: null
 emergencyService: false
 portableToilets: false

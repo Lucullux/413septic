@@ -12,6 +12,7 @@ export async function getStaticPaths() {
 
 const { contractor } = Astro.props;
 const { data } = contractor;
+const displayLocation = data.location.includes(',') ? data.location : `${data.location}, MA`;
 const { Content } = await render(contractor);
 
 const allServices = await getCollection('services');
@@ -26,8 +27,8 @@ const schema = {
   name: data.name,
   address: {
     '@type': 'PostalAddress',
-    addressLocality: data.location,
-    addressRegion: 'MA',
+    addressLocality: data.location.split(',')[0].trim(),
+    addressRegion: data.location.includes(',') ? data.location.split(',')[1].trim() : 'MA',
     addressCountry: 'US',
   },
   ...(data.phone ? { telephone: data.phone } : {}),
@@ -46,7 +47,7 @@ const schema = {
 
 <BaseLayout
   title={data.name}
-  description={data.description ?? `${data.name} — septic contractor based in ${data.location}, MA, serving Franklin County and surrounding areas.`}
+  description={data.description ?? `${data.name} — septic contractor based in ${displayLocation}, serving Franklin County and surrounding areas.`}
   ogType="business.business"
   schema={schema}
 >
@@ -65,7 +66,7 @@ const schema = {
           {data.tier === 'claimed' && <span class="bg-forest-600 text-white text-xs font-semibold px-2 py-0.5 rounded">Verified</span>}
         </div>
         <h1 class="text-3xl font-extrabold text-gray-900">{data.name}</h1>
-        <p class="text-gray-500 mt-1">{data.location}, MA{data.yearsInBusiness ? ` · Est. ${data.established ?? `${new Date().getFullYear() - data.yearsInBusiness}`}` : ''}</p>
+        <p class="text-gray-500 mt-1">{displayLocation}{data.yearsInBusiness ? ` · Est. ${data.established ?? `${new Date().getFullYear() - data.yearsInBusiness}`}` : ''}</p>
       </div>
     </div>
 

@@ -9,29 +9,49 @@ yearsInBusiness: null
 established: null
 owner: null
 phone: "(413) 772-6531"
-website: null
+website: "https://bostleysanitaryserviceinc.localsearch.com"
 email: null
 services:
   - septic-pumping
   - title-5-inspection
+  - new-system-installation
+  - line-jetting
 townsServed:
-  - colrain
-  - greenfield
-  - shelburne
+  - ashfield
+  - bernardston
   - buckland
   - charlemont
+  - colrain
+  - conway
+  - deerfield
+  - erving
+  - gill
+  - greenfield
   - hawley
   - heath
+  - leverett
+  - leyden
+  - monroe
+  - montague
+  - new-salem
+  - northfield
+  - orange
   - rowe
+  - shelburne
+  - shutesbury
+  - sunderland
+  - warwick
+  - wendell
+  - whately
 licensedIn: []
 description: null
 longDescription: |
-  Bostley Sanitary Service is a septic pumping and inspection company based in Colrain, serving the hill towns of western Franklin County. Their service area covers some of the county's more rural terrain - including Rowe, Hawley, and Heath - where reliable septic contractors are harder to come by.
+  Bostley Sanitary Service is a family-owned and operated septic company on Nelson Road in Colrain with over 55 years in business, serving Western Massachusetts and southern Vermont year-round.
 
-  They offer routine septic pumping and Title 5 inspections, making them a practical choice for homeowners in the upper Pioneer Valley who need a local provider familiar with the conditions and soil types common to that part of the county.
+  Their listed services include septic tank and system cleaning, installations, repairs, cesspool service, sewer line cleaning, Title 5 inspections, portable toilet rental and excavation work, along with sewage hauling for restaurants, schools and factories. Their listing shows them open 24 hours.
 photos: null
 emergencyService: false
-portableToilets: false
+portableToilets: true
 soilEvaluator: false
 titleVInspector: false
 specialties: null

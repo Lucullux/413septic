@@ -12,16 +12,41 @@ phone: "(413) 665-2735"
 website: null
 email: null
 services:
-  - system-replacement
   - new-system-installation
+  - system-replacement
 townsServed:
+  - ashfield
+  - bernardston
+  - buckland
+  - charlemont
+  - colrain
+  - conway
   - deerfield
+  - erving
+  - gill
+  - greenfield
+  - hawley
+  - heath
+  - leverett
+  - leyden
+  - monroe
+  - montague
+  - new-salem
+  - northfield
+  - orange
+  - rowe
+  - shelburne
+  - shutesbury
+  - sunderland
+  - warwick
+  - wendell
+  - whately
 licensedIn: []
 description: null
 longDescription: |
-  Henry C. Kocot & Sons is a family-owned excavation and trucking company on Whately Road in South Deerfield, in business since 1960.
+  Henry C. Kocot & Sons is a family-owned excavation and trucking company in South Deerfield, in business since 1960. They install complete septic systems of all types alongside commercial and residential excavation, grading, demolition, driveways and land clearing.
 
-  A customer review describes hiring them for a septic system replacement. We have not yet confirmed their full list of septic services or their service area with the business.
+  They serve Franklin County, Hampshire County and the surrounding area.
 photos: null
 emergencyService: false
 portableToilets: false
