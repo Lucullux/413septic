@@ -12,6 +12,7 @@ phone: "(413) 584-1814"
 website: null
 email: null
 services:
+  - system-replacement
   - leach-field-repair
 townsServed: []
 licensedIn: []
@@ -19,7 +20,7 @@ description: null
 longDescription: |
   River Drive Excavating, Inc. is a family-owned septic system and excavation contractor on River Drive in Hadley that has operated since 1964.
 
-  A customer review describes them installing a new leach field after a failed Title 5 inspection. Hadley is just south of Franklin County, and we have not confirmed which Franklin County towns they cover.
+  Customer reviews describe them replacing septic systems to meet Title 5 requirements and installing new leach fields after failed inspections. Hadley is just south of Franklin County, and they do not publish a service area, so ask whether they cover your town.
 photos: null
 emergencyService: false
 portableToilets: false

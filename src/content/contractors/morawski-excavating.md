@@ -12,12 +12,9 @@ phone: "(413) 665-4654"
 website: null
 email: null
 services:
-  - system-replacement
   - new-system-installation
+  - system-replacement
   - perc-test
-  - septic-system-design
-  - leach-field-repair
-  - baffle-repair
 townsServed:
   - greenfield
   - deerfield
@@ -31,7 +28,7 @@ description: null
 longDescription: |
   Morawski Excavating is a family-owned excavation company on Long Plain Road in South Deerfield that has been in business for nearly 20 years and specializes in septic repairs and installations.
 
-  Their work ranges from small homeowner projects to light commercial jobs.
+  They also arrange percolation tests with one call, lining up the sanitarian or engineer, the town Board of Health agent and the backhoe. Their work ranges from small homeowner projects to light commercial jobs.
 photos: null
 emergencyService: false
 portableToilets: false

@@ -13,17 +13,36 @@ website: null
 email: null
 services:
   - title-5-inspection
+  - septic-inspection
   - septic-system-design
   - perc-test
 townsServed:
+  - ashfield
+  - bernardston
+  - buckland
   - charlemont
   - colrain
+  - conway
+  - deerfield
+  - erving
+  - gill
+  - greenfield
   - hawley
-  - rowe
+  - heath
+  - leverett
+  - leyden
   - monroe
-  - buckland
+  - montague
+  - new-salem
+  - northfield
+  - orange
+  - rowe
   - shelburne
-  - ashfield
+  - shutesbury
+  - sunderland
+  - warwick
+  - wendell
+  - whately
 licensedIn: []
 description: null
 longDescription: |
