@@ -47,7 +47,7 @@ const schema = {
 
 <BaseLayout
   title={data.name}
-  description={data.description ?? `${data.name} — septic contractor based in ${displayLocation}, serving Franklin County and surrounding areas.`}
+  description={data.description ?? `${data.name} - septic contractor based in ${displayLocation}, serving Franklin County and surrounding areas.`}
   ogType="business.business"
   schema={schema}
 >
@@ -86,7 +86,7 @@ const schema = {
       )}
       {data.emergencyService && (
         <div class="ml-auto">
-          <span class="bg-red-50 text-red-700 border border-red-200 px-3 py-2 rounded font-semibold text-sm">⚡ 24/7 Emergency Service</span>
+          <span class="bg-red-50 text-red-700 border border-red-200 px-3 py-2 rounded font-semibold text-sm">24/7 emergency service</span>
         </div>
       )}
     </div>
@@ -165,9 +165,9 @@ const schema = {
           <div>
             <h2 class="text-lg font-bold text-gray-800 mb-3">Licensing & Credentials</h2>
             <ul class="space-y-1 text-sm text-gray-600">
-              {data.titleVInspector && <li class="flex items-center gap-2"><span class="text-forest-600">✓</span> Licensed Title V Inspector</li>}
-              {data.soilEvaluator && <li class="flex items-center gap-2"><span class="text-forest-600">✓</span> Licensed Soil Evaluator</li>}
-              {data.portableToilets && <li class="flex items-center gap-2"><span class="text-forest-600">✓</span> Portable Toilet Rental</li>}
+              {data.titleVInspector && <li class="list-disc ml-5">Licensed Title V Inspector</li>}
+              {data.soilEvaluator && <li class="list-disc ml-5">Licensed Soil Evaluator</li>}
+              {data.portableToilets && <li class="list-disc ml-5">Portable Toilet Rental</li>}
               {data.licensedIn.length > 0 && (
                 <li>Licensed hauler in: {data.licensedIn.join(', ')}</li>
               )}

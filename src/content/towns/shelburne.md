@@ -34,7 +34,7 @@ Shelburne has an independent **Board of Health** responsible for septic permitti
 
 ## What Rules Apply
 
-As of our last verification, Shelburne does not have local septic regulations that exceed the Title 5 state standard. All septic work — new installations, repairs, and upgrades — must comply with Title 5 requirements:
+As of our last verification, Shelburne does not have local septic regulations that exceed the Title 5 state standard. All septic work - new installations, repairs, and upgrades - must comply with Title 5 requirements:
 
 - Soil evaluation and percolation testing before design
 - Licensed engineer system design

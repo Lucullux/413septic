@@ -100,7 +100,7 @@ const schema = {
         ? `This information was compiled from ${data.localRegsSource}. `
         : 'This information was compiled from publicly available sources. '
       }
-      Regulations can change — confirm with the {data.name} Board of Health before making any decisions.
+      Regulations can change - confirm with the {data.name} Board of Health before making any decisions.
       {data.bohPhone && <span> Call: <a href={`tel:${data.bohPhone.replace(/\D/g,'')}`} class="text-forest-700 hover:underline">{data.bohPhone}</a></span>}
     </div>
 

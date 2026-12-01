@@ -127,7 +127,7 @@ const showPumpReminder = ['maintenance', 'related'].includes(data.category);
       </h2>
       {contractors.length > 0
         ? (
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white border border-earth-200 rounded-md divide-y divide-earth-100 overflow-hidden">
             {contractors.map(c => (
               <ContractorCard
                 name={c.data.name}

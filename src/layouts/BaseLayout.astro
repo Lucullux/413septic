@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/public-sans';
 import '../styles/global.css';
 
 interface Props {
@@ -11,7 +13,7 @@ interface Props {
 
 const {
   title,
-  description = '413Septic.com — Your local guide to septic systems in western Massachusetts. Find contractors, look up town regulations, and get reminders when it\'s time to pump.',
+  description = '413Septic.com - Your local guide to septic systems in western Massachusetts. Find contractors, look up town regulations, and get reminders when it\'s time to pump.',
   canonicalURL,
   ogType = 'website',
   schema,
@@ -45,9 +47,6 @@ const schemaArray = schema
   <meta name="twitter:title" content={fullTitle} />
   <meta name="twitter:description" content={description} />
   <link rel="sitemap" href="/sitemap-index.xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   {schemaArray.map((s) => (
     <script type="application/ld+json" set:html={JSON.stringify(s)} />
   ))}
@@ -61,32 +60,31 @@ const schemaArray = schema
   </script>
 </head>
 <body class="min-h-screen flex flex-col bg-earth-50 text-gray-800">
-  <header class="bg-forest-700 text-white shadow-md">
+  <header class="bg-white border-b border-earth-200">
     <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-2 text-white no-underline hover:text-forest-200">
-        <span class="text-2xl font-extrabold tracking-tight">413Septic</span>
-        <span class="text-forest-300 text-sm font-medium hidden sm:inline">.com</span>
+      <a href="/" class="flex items-center gap-2 no-underline" aria-label="413Septic home">
+        <span class="bg-forest-700 text-white font-bold text-sm leading-none rounded px-1.5 py-1.5 tracking-wide">413</span>
+        <span class="text-gray-900 text-2xl font-bold leading-none" style="font-family: var(--font-heading);">Septic</span>
       </a>
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
-        <a href="/directory/" class="text-forest-100 hover:text-white">Find a Contractor</a>
-        <a href="/towns/" class="text-forest-100 hover:text-white">Towns</a>
-        <a href="/services/" class="text-forest-100 hover:text-white">Services</a>
-        <a href="/articles/" class="text-forest-100 hover:text-white">Articles</a>
-        <a href="/tools/pump-reminder/" class="bg-accent-500 hover:bg-accent-600 text-white px-3 py-1.5 rounded font-semibold text-xs uppercase tracking-wide">Pump Reminder</a>
+        <a href="/directory/" class="text-gray-700 hover:text-forest-800">Find a Contractor</a>
+        <a href="/towns/" class="text-gray-700 hover:text-forest-800">Towns</a>
+        <a href="/services/" class="text-gray-700 hover:text-forest-800">Services</a>
+        <a href="/articles/" class="text-gray-700 hover:text-forest-800">Articles</a>
+        <a href="/tools/pump-reminder/" class="text-forest-700 border border-forest-600 hover:bg-forest-50 px-3 py-1.5 rounded font-semibold">Pump Reminder</a>
       </nav>
-      <!-- Mobile nav toggle (JS-free visible links) -->
       <details class="md:hidden relative">
-        <summary class="list-none cursor-pointer p-2 rounded hover:bg-forest-600">
+        <summary class="list-none cursor-pointer p-2 rounded text-gray-700 hover:bg-earth-100" aria-label="Menu">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </summary>
-        <div class="absolute right-0 top-full mt-1 w-52 bg-forest-800 rounded shadow-lg py-2 z-50">
-          <a href="/directory/" class="block px-4 py-2 text-forest-100 hover:bg-forest-700 hover:text-white text-sm">Find a Contractor</a>
-          <a href="/towns/" class="block px-4 py-2 text-forest-100 hover:bg-forest-700 hover:text-white text-sm">Towns</a>
-          <a href="/services/" class="block px-4 py-2 text-forest-100 hover:bg-forest-700 hover:text-white text-sm">Services</a>
-          <a href="/articles/" class="block px-4 py-2 text-forest-100 hover:bg-forest-700 hover:text-white text-sm">Articles</a>
-          <a href="/tools/pump-reminder/" class="block px-4 py-2 text-accent-400 hover:bg-forest-700 font-semibold text-sm">Pump Reminder</a>
+        <div class="absolute right-0 top-full mt-1 w-52 bg-white border border-earth-200 rounded shadow-lg py-2 z-50">
+          <a href="/directory/" class="block px-4 py-2 text-gray-700 hover:bg-earth-50 text-sm">Find a Contractor</a>
+          <a href="/towns/" class="block px-4 py-2 text-gray-700 hover:bg-earth-50 text-sm">Towns</a>
+          <a href="/services/" class="block px-4 py-2 text-gray-700 hover:bg-earth-50 text-sm">Services</a>
+          <a href="/articles/" class="block px-4 py-2 text-gray-700 hover:bg-earth-50 text-sm">Articles</a>
+          <a href="/tools/pump-reminder/" class="block px-4 py-2 text-forest-700 hover:bg-earth-50 font-semibold text-sm">Pump Reminder</a>
         </div>
       </details>
     </div>
@@ -159,7 +157,7 @@ const schemaArray = schema
         </div>
       </div>
       <div class="border-t border-forest-700 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-forest-400">
-        <p>© {new Date().getFullYear()} 413Septic.com — Western Massachusetts Septic Guide</p>
+        <p>© {new Date().getFullYear()} 413Septic.com - Western Massachusetts Septic Guide</p>
         <p>Built by <a href="https://banaswebdesign.com" class="text-forest-300 hover:text-white">Banas Web Design</a></p>
       </div>
     </div>

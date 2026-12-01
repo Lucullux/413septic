@@ -30,7 +30,7 @@ Buckland is a small Franklin County town situated along the Deerfield River. The
 
 ## Health Services
 
-Buckland's public health services are provided through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)** — a shared regional health service covering 13 Franklin County towns. This arrangement means Buckland does not have a standalone health department; instead, trained public health staff from FRCOG handle permitting, inspections coordination, and enforcement on behalf of the local Board of Health.
+Buckland's public health services are provided through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)** - a shared regional health service covering 13 Franklin County towns. This arrangement means Buckland does not have a standalone health department; instead, trained public health staff from FRCOG handle permitting, inspections coordination, and enforcement on behalf of the local Board of Health.
 
 ## What Rules Apply
 

@@ -26,11 +26,11 @@ regulationsIntro: "Montague homeowners should verify local septic requirements b
 
 
 
-Montague is a multi-village community in Franklin County with a population of approximately 8,600. It is one of the larger towns in the county. Montague has **partial municipal sewer coverage** — some areas of town are served by the municipal sewer system, while other areas (particularly more rural villages) rely on private septic systems.
+Montague is a multi-village community in Franklin County with a population of approximately 8,600. It is one of the larger towns in the county. Montague has **partial municipal sewer coverage** - some areas of town are served by the municipal sewer system, while other areas (particularly more rural villages) rely on private septic systems.
 
 ## Municipal Sewer vs. Private Septic
 
-Montague's sewer system serves parts of the town, primarily in denser village areas. Properties connected to municipal sewer are not subject to Title 5 or private septic permitting. However, a significant portion of Montague — especially rural parcels outside the sewer service area — relies on private onsite septic systems.
+Montague's sewer system serves parts of the town, primarily in denser village areas. Properties connected to municipal sewer are not subject to Title 5 or private septic permitting. However, a significant portion of Montague - especially rural parcels outside the sewer service area - relies on private onsite septic systems.
 
 **To determine whether your property is on sewer or septic**, contact the Montague Department of Public Works or the Board of Health.
 

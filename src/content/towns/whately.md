@@ -45,7 +45,7 @@ As of our last verification, Whately does not have local septic regulations beyo
 
 ## Agricultural Setting
 
-Whately is primarily an agricultural community known for vegetable farming and tobacco production. Properties in farming areas may have site conditions — including seasonally high water tables or agricultural runoff concerns — that should be factored into septic system design. Discuss your site conditions thoroughly with your engineer.
+Whately is primarily an agricultural community known for vegetable farming and tobacco production. Properties in farming areas may have site conditions - including seasonally high water tables or agricultural runoff concerns - that should be factored into septic system design. Discuss your site conditions thoroughly with your engineer.
 
 ## Permitting Process
 
@@ -62,4 +62,4 @@ For septic work in Whately, the process runs through the Foothills Health Distri
 
 As of our last verification, specific contact details for the Foothills Health District as it relates to Whately were not confirmed in our records. Contact Whately Town Hall or search for the Foothills Health District directly to obtain current contact information.
 
-> **Note for Whately homeowners:** Be sure to contact the Foothills Health District — not FRCOG/CPHS — for your septic permitting needs. This is Whately's designated health service provider.
+> **Note for Whately homeowners:** Be sure to contact the Foothills Health District - not FRCOG/CPHS - for your septic permitting needs. This is Whately's designated health service provider.

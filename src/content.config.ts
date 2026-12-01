@@ -102,6 +102,7 @@ const articles = defineCollection({
     publishDate: z.string(),
     updatedDate: z.string().nullable().optional(),
     hasFAQ: z.boolean().default(false),
+    sources: z.array(z.object({ label: z.string(), url: z.string() })).optional(),
     faqItems: z.array(z.object({ question: z.string(), answer: z.string() })).nullable().optional(),
     showPumpReminderCTA: z.boolean().default(false),
     showDirectoryCTA: z.boolean().default(false),

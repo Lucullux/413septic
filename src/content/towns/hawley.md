@@ -30,7 +30,7 @@ Hawley is one of the smallest and most rural communities in Franklin County, wit
 
 ## Health Services
 
-Hawley's public health services are provided through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)**. Given Hawley's very small population, the shared CPHS model is particularly important — it would be impractical for a town this size to maintain a standalone health department with professional staff.
+Hawley's public health services are provided through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)**. Given Hawley's very small population, the shared CPHS model is particularly important - it would be impractical for a town this size to maintain a standalone health department with professional staff.
 
 ## What Rules Apply
 
@@ -43,7 +43,7 @@ As of our last verification, Hawley does not have local septic regulations beyon
 
 ## Rural and Hilltown Conditions
 
-Hawley's terrain is characteristic of the Berkshire foothills — hilly, rocky, and with variable soils. These conditions can make conventional septic system design more challenging and costly. Properties with steep slopes, shallow bedrock, or high groundwater may require alternative system technologies such as mounded systems or pressure-dosed systems.
+Hawley's terrain is characteristic of the Berkshire foothills - hilly, rocky, and with variable soils. These conditions can make conventional septic system design more challenging and costly. Properties with steep slopes, shallow bedrock, or high groundwater may require alternative system technologies such as mounded systems or pressure-dosed systems.
 
 If you are purchasing undeveloped land in Hawley with the intention to build, a thorough soil evaluation before purchase is strongly recommended.
 

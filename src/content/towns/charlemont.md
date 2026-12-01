@@ -43,7 +43,7 @@ As of our last verification, Charlemont does not have locally adopted septic reg
 
 ## Hilltown Considerations
 
-Charlemont's terrain — characterized by hillside topography and rocky soils — can make septic system design more complex and expensive than in flatter areas. Homeowners should anticipate the possibility of needing engineered systems or alternative technologies if conventional gravity systems are not feasible on their lot. A site evaluation by a licensed professional is the essential first step.
+Charlemont's terrain - characterized by hillside topography and rocky soils - can make septic system design more complex and expensive than in flatter areas. Homeowners should anticipate the possibility of needing engineered systems or alternative technologies if conventional gravity systems are not feasible on their lot. A site evaluation by a licensed professional is the essential first step.
 
 ## Permitting Process
 

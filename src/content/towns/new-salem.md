@@ -26,7 +26,7 @@ regulationsIntro: "New Salem homeowners should verify local septic requirements 
 
 
 
-New Salem is a small Franklin County community located directly within the **Quabbin Reservoir watershed** — one of the most significant drinking water supply watersheds in New England. This location has important implications for septic system regulation beyond the standard Title 5 requirements.
+New Salem is a small Franklin County community located directly within the **Quabbin Reservoir watershed** - one of the most significant drinking water supply watersheds in New England. This location has important implications for septic system regulation beyond the standard Title 5 requirements.
 
 ## Health Services
 

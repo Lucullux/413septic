@@ -30,7 +30,7 @@ Monroe is one of the smallest municipalities in Massachusetts, with a population
 
 ## Health Services
 
-Monroe's public health services are provided through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)**. For a town of Monroe's size, the CPHS model is essential — it would be impossible for a community this small to staff and fund an independent health department.
+Monroe's public health services are provided through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)**. For a town of Monroe's size, the CPHS model is essential - it would be impossible for a community this small to staff and fund an independent health department.
 
 ## What Rules Apply
 

@@ -30,11 +30,11 @@ Colrain is a hilltowns community in northern Franklin County. Like most rural Fr
 
 ## Health Services
 
-Colrain's Board of Health operates through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)** — the shared health services network serving 13 towns in Franklin County. The CPHS provides professional public health staff to handle permitting, inspection oversight, and regulatory compliance for the Colrain Board of Health.
+Colrain's Board of Health operates through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)** - the shared health services network serving 13 towns in Franklin County. The CPHS provides professional public health staff to handle permitting, inspection oversight, and regulatory compliance for the Colrain Board of Health.
 
 ## What Rules Apply
 
-As of our last verification, Colrain does not have local septic regulations that exceed the Title 5 state standard. All septic work — whether new installation, repair, or upgrade — must comply with:
+As of our last verification, Colrain does not have local septic regulations that exceed the Title 5 state standard. All septic work - whether new installation, repair, or upgrade - must comply with:
 
 - Massachusetts Title 5 design and construction standards
 - Required inspections at the time of property transfer
