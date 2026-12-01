@@ -2,13 +2,13 @@
 name: "Morawski Excavating"
 slug: morawski-excavating
 tier: free
-location: "Greenfield"
+location: "South Deerfield"
 county: franklin
 inCounty: true
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
+phone: "(413) 665-4654"
 website: null
 email: null
 services:
@@ -29,9 +29,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Morawski Excavating is a Greenfield-based contractor handling the full range of septic system construction and repair - new installations, system replacements, perc testing, system design, leach field repair, and baffle repair. The inclusion of baffle repair is notable, as many excavating contractors leave that work to pumping companies.
+  Morawski Excavating is a family-owned excavation company on Long Plain Road in South Deerfield that has been in business for nearly 20 years and specializes in septic repairs and installations.
 
-  Operating out of Greenfield gives them convenient access to the central and southern portions of Franklin County, and their system design capability makes them relevant early in the process for homeowners planning new construction or major system upgrades.
+  Their work ranges from small homeowner projects to light commercial jobs.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -41,7 +41,7 @@ specialties: null
 sources:
   - google-maps
   - angi
-multiSourceVerified: true
+multiSourceVerified: false
 flagged: false
 flagNotes: null
 status: active

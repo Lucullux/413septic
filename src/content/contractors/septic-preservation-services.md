@@ -2,8 +2,8 @@
 name: "Septic Preservation Services"
 slug: septic-preservation-services
 tier: free
-location: "Grafton"
-county: hampshire
+location: "Norton"
+county: other
 inCounty: false
 yearsInBusiness: null
 established: null
@@ -27,9 +27,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Septic Preservation Services is a Grafton-based company that operates regionally across central and western Massachusetts. Their specialty is I/A (innovative/alternative) system maintenance - the more complex nitrogen-reducing systems increasingly required near sensitive water bodies - alongside conventional pumping, filter cleaning, and Title 5 inspections.
+  Septic Preservation Services is based in Norton, in southeastern Massachusetts. The company inspects, maintains and repairs septic systems and specializes in aerobic treatment for failing or clogged drain fields and in innovative/alternative (I/A) system maintenance.
 
-  For Franklin County homeowners with an I/A system, which requires more frequent and specialized service visits than conventional systems, Septic Preservation is one of the few providers in the region equipped to handle it properly.
+  We have not confirmed that they travel to Franklin County. If you have an I/A system that needs a licensed maintenance operator, call to ask whether they cover your town.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -39,9 +39,9 @@ specialties: null
 sources:
   - google-maps
   - company-website
-multiSourceVerified: true
-flagged: false
-flagNotes: null
-status: active
+multiSourceVerified: false
+flagged: true
+flagNotes: "Based in Norton in southeastern Massachusetts. Service to Franklin County has not been confirmed."
+status: needs-phone-verification
 lastVerified: null
 ---

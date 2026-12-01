@@ -10,7 +10,7 @@ relatedTowns: [greenfield, montague, orange, northfield, deerfield]
 relatedServices: [cesspool-conversion, system-replacement, title-5-inspection, perc-test]
 relatedArticles: [ma-septic-tax-credit, system-replacement-cost-western-ma, title-5-inspection-guide]
 publishDate: "2026-03-29"
-updatedDate: null
+updatedDate: "2026-12-01"
 hasFAQ: true
 faqItems:
   - question: "How do I know if my home has a cesspool?"
@@ -96,9 +96,9 @@ Get at least three bids from licensed installers once you have a permitted desig
 
 ## Financial Help Available
 
-The Massachusetts Septic Tax Credit (up to $6,000 over four years) applies to cesspool conversions, since a cesspool at time of sale or ordered upgrade constitutes a failing system under Title 5. Income limits apply — see our full guide to the [MA Septic Tax Credit](/articles/ma-septic-tax-credit).
+The Massachusetts septic tax credit covers 60% of the cost of replacing a failed cesspool at your principal residence, counting up to $30,000 in costs, for a maximum credit of $18,000 claimed at up to $4,000 a year. See our full guide to the [MA Septic Tax Credit](/articles/ma-septic-tax-credit/).
 
-The MassHousing Septic Loan Program (loans up to $25,000 at below-market rates) can be used for cesspool conversion costs as well.
+MassHousing's Septic Repair Loan Program (loans up to $25,000 at low or no interest, depending on household income) can also help pay to bring a failed system into compliance.
 
 ## Franklin County Context
 

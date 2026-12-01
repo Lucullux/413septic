@@ -2,13 +2,13 @@
 name: "Renaissance Excavating"
 slug: renaissance-excavating
 tier: free
-location: "Buckland"
+location: "Gill"
 county: franklin
 inCounty: true
-yearsInBusiness: null
-established: null
+yearsInBusiness: 56
+established: 1970
 owner: null
-phone: null
+phone: "(413) 863-4462"
 website: null
 email: null
 services:
@@ -18,6 +18,7 @@ services:
   - septic-system-design
   - leach-field-repair
 townsServed:
+  - gill
   - buckland
   - shelburne
   - ashfield
@@ -28,9 +29,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Renaissance Excavating is a Buckland-based contractor specializing in septic system design, installation, and repair. Their services include new installations, full system replacements, perc testing, system design, and leach field repair across seven towns.
+  Renaissance Excavating, Inc. is based on Main Road in Gill and has served Franklin and neighboring counties since 1970, when president Doug Edson started the business with one backhoe. They do excavation of all types for residential, commercial and industrial clients.
 
-  Buckland's location in the hill towns makes Renaissance a natural fit for homeowners in the more rugged western terrain of Franklin County, where soil variability and slope make experienced local excavating knowledge particularly important.
+  The septic services and towns shown on this page have not been confirmed with the business. Call to ask about your project and your town.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -40,7 +41,7 @@ specialties: null
 sources:
   - google-maps
   - local-referral
-multiSourceVerified: true
+multiSourceVerified: false
 flagged: false
 flagNotes: null
 status: active

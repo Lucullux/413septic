@@ -10,7 +10,7 @@ relatedTowns: [deerfield, greenfield, montague, sunderland, northfield, orange]
 relatedServices: [system-replacement, perc-test, septic-system-design, cesspool-conversion, mound-system]
 relatedArticles: [ma-septic-tax-credit, title-5-inspection-guide, buying-home-septic-western-ma]
 publishDate: "2026-03-29"
-updatedDate: null
+updatedDate: "2026-12-01"
 hasFAQ: true
 faqItems:
   - question: "What does a full septic system replacement cost in western Massachusetts?"
@@ -20,7 +20,7 @@ faqItems:
   - question: "How long does septic system replacement take from start to finish?"
     answer: "From the initial perc test to completed installation, plan on a minimum of 6–12 weeks under normal circumstances. The process includes a perc test and soil evaluation, engineering design, permit application and approval, contractor scheduling, and installation. If the BOH has questions or revisions are needed, the timeline can stretch."
   - question: "Can I get financial help for a septic replacement in Massachusetts?"
-    answer: "Yes. The MA Septic Repair Tax Credit allows eligible homeowners to claim up to $6,000 in state income tax credits (spread over 4 years) for qualifying septic repairs or replacements. The MassHousing Septic Loan Program provides low-interest loans up to $25,000. Both programs can be used together."
+    answer: "Yes. The Massachusetts septic tax credit covers 60% of the cost of repairing or replacing a failed system at your principal residence, counting up to $30,000 in costs, for a maximum credit of $18,000 claimed at up to $4,000 a year. MassHousing's Septic Repair Loan Program offers low- and no-interest loans up to $25,000. You can use both, though the credit is reduced by any interest subsidy from a below-market loan."
   - question: "Do I need a perc test before replacing my septic system?"
     answer: "In most cases, yes. A percolation test and soil evaluation are required to determine what type of replacement system is appropriate for your site and to support the engineering design. Your system designer (a licensed site evaluator) will schedule the perc test with the Board of Health present."
 showPumpReminderCTA: false
@@ -84,11 +84,11 @@ Total timeline from perc test to working system: **6–12 weeks minimum** under 
 
 ## Financial Assistance Available
 
-**Massachusetts Septic Repair Tax Credit.** If your system was found failing and you're replacing it at your primary residence, you may qualify for up to $6,000 in state income tax credits, available at $1,500/year over four years. Income limits apply. See our full guide to the [MA Septic Tax Credit](/articles/ma-septic-tax-credit).
+**Massachusetts septic tax credit.** If your system failed and you're replacing it at your principal residence, the state credit covers 60% of your costs, counting up to $30,000, for a maximum of $18,000. You claim it at up to $4,000 a year and carry the rest forward for up to five more years. See our full guide to the [MA Septic Tax Credit](/articles/ma-septic-tax-credit/).
 
-**MassHousing Septic Loan Program.** Low-interest loans up to $25,000 for septic repair or replacement at owner-occupied primary residences. The loan is tied to the property and can be repaid over up to 20 years. Income limits apply but are more generous than the tax credit.
+**MassHousing Septic Repair Loan Program.** Low- and no-interest loans from $1,000 to $25,000 for septic repair or replacement, with the rate depending on household income. Income limits apply and are updated periodically, so check [masshousing.com/septic](https://www.masshousing.com/septic) for the current table and participating lenders.
 
-**Stacking both.** You can use the MassHousing loan to finance the full replacement cost and then apply the tax credit to reduce your state taxes over four years, effectively reducing your net cost. A $20,000 replacement financed through MassHousing, with the full $6,000 tax credit applied over four years, costs you net $14,000 in principal — spread over 20 years of low-interest payments.
+**Stacking both.** You can finance the replacement with a MassHousing loan and still claim the tax credit. The credit is reduced by any interest subsidy you get from a below-market loan, but on a $20,000 replacement the credit before that reduction is $12,000, so the two together still cut the real cost substantially.
 
 ## Getting Accurate Bids
 

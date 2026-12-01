@@ -1,8 +1,8 @@
 ---
-title: "MA Septic Tax Credit: How to Claim Up to $6,000 for Septic Repairs"
+title: "MA Septic Tax Credit: How to Claim Up to $18,000 for Septic Repairs"
 slug: "ma-septic-tax-credit"
-metaTitle: "Massachusetts Septic Tax Credit — How to Claim $6,000 | 413Septic.com"
-metaDescription: "The MA septic tax credit lets homeowners claim up to $6,000 for qualifying septic repairs or replacement. Here's exactly how it works and how to claim it."
+metaTitle: "Massachusetts Septic Tax Credit: How to Claim Up to $18,000 | 413Septic.com"
+metaDescription: "The MA septic tax credit covers 60% of the cost to repair or replace a failed septic system, up to $18,000. Here's who qualifies and how to claim it on Schedule SC."
 category: regulatory
 targetKeyword: "massachusetts septic tax credit"
 searcherIntent: informational
@@ -10,124 +10,134 @@ relatedTowns: [deerfield, greenfield, sunderland, northfield, orange]
 relatedServices: [system-replacement, cesspool-conversion, leach-field-repair]
 relatedArticles: [system-replacement-cost-western-ma, buying-home-septic-western-ma, cesspool-vs-septic-upgrade]
 publishDate: "2026-03-29"
-updatedDate: null
+updatedDate: "2026-12-01"
 hasFAQ: true
 faqItems:
   - question: "How much is the Massachusetts septic tax credit worth?"
-    answer: "The credit is worth up to $6,000 total. It's delivered at a maximum of $1,500 per year over four years. You cannot take the entire $6,000 in a single tax year — it's spread out regardless of how much you spent."
-  - question: "What income level qualifies for the MA septic tax credit?"
-    answer: "The credit is available to homeowners with Massachusetts household income up to $75,000. Above $75,000, the credit phases out. At $125,000 household income, the credit is fully phased out. Note that 'household income' for this purpose is your Massachusetts adjusted gross income."
+    answer: "The credit is 60% of what you paid to repair or replace a failed cesspool or septic system, counting up to $30,000 in costs. That makes the maximum credit $18,000 per residential property. You can claim up to $4,000 of it per year, and unused credit carries forward for up to five more tax years."
+  - question: "Is there an income limit for the MA septic tax credit?"
+    answer: "The Department of Revenue's eligibility rules do not include an income limit. You need to own the Massachusetts home, live in it as your principal residence, and not be claimed as a dependent by another taxpayer. Because the credit reduces the state income tax you owe, how fast you can use it depends on how much tax you owe each year."
   - question: "Does the MA septic tax credit apply to new construction?"
-    answer: "No. The credit applies to repair or replacement of an existing system that has been found to be failing or ordered upgraded. New construction septic systems do not qualify."
-  - question: "Can I claim the tax credit and also use the MassHousing Septic Loan?"
-    answer: "Yes. The MassHousing Septic Loan Program and the MA Septic Tax Credit are separate programs and can be used together. The loan covers the upfront cost; the tax credit reduces your state tax liability over four years. Stacking both programs effectively lowers your total cost."
+    answer: "No. The credit is for repairing or replacing a failed cesspool or septic system, or for work required under Title 5 or a DEP watershed permit. A septic system installed for a newly built home is not a repair or replacement of a failed system."
+  - question: "Can I claim the tax credit and also use a MassHousing septic loan?"
+    answer: "Yes, they are separate programs and you can use both. One catch: the credit is reduced by any interest subsidy you receive from a below-market loan or betterment, so a 0% or low-rate loan lowers the credit somewhat. Schedule SC includes the lines for calculating that reduction."
   - question: "What documentation do I need to claim the credit?"
-    answer: "You'll need: a copy of the Title 5 inspection showing the system is failing or non-conforming, the Board of Health permit for the repair or replacement, and invoices from the licensed contractor showing what was done and the cost. Keep these on file — you'll reference them over multiple tax years."
+    answer: "File Schedule SC with your Massachusetts return and enter the credit on Schedule CMS using the code SEPTIC. Keep the Certificate of Compliance from your Board of Health, or a verification letter from your city or town if you don't have one, along with your contractor invoices showing what you paid."
 showPumpReminderCTA: false
 showDirectoryCTA: true
 ---
 
-If your Massachusetts home has a failing septic system and you're facing a major repair or replacement bill, the state's Septic Repair Tax Credit can offset a meaningful chunk of that cost. Here's how the credit works, what qualifies, what doesn't, and how to claim it.
+*Updated December 1, 2026 to reflect the current Department of Revenue figures.*
+
+If your Massachusetts home has a failed septic system and you're facing a major repair or replacement bill, the state's septic tax credit can cover a large share of it. Here's how the credit works, what qualifies, what doesn't, and how to claim it.
 
 ## What the Credit Is
 
-The Massachusetts Septic Repair Tax Credit is a state income tax credit for homeowners who repair or replace a failed or ordered-upgraded private septic system at their primary residence.
+The Massachusetts septic credit (officially the "Septic Credit for Repairing or Replacing a Failed Cesspool or Septic System") is a state income tax credit for homeowners who repair or replace a failed system at their principal residence.
 
-The key details:
-- **Maximum total credit:** $6,000
-- **Maximum per year:** $1,500
-- **Duration:** Spread over four consecutive tax years at up to $1,500/year
-- **Type:** Non-refundable income tax credit (reduces your MA state tax liability; if your tax liability is less than $1,500 in a given year, you can't carry the excess forward to year five — you just lose it)
+The key numbers:
+- **Credit rate:** 60% of your actual costs
+- **Costs that count:** up to $30,000
+- **Maximum total credit:** $18,000 per residential property
+- **Maximum per year:** $4,000
+- **Carryforward:** unused credit can be used for up to five tax years after the year you first claim it
 
-The credit is worth taking seriously. On a $20,000 system replacement, a $6,000 credit represents 30% of the cost.
+The credit reduces the Massachusetts income tax you owe, and you start claiming it for the tax year the work is completed.
+
+On a $20,000 system replacement, the credit is $12,000, which is 60% of the cost.
+
+**If you've seen $6,000 quoted elsewhere:** that was the old rule, when the credit was 40% of up to $15,000 in costs. The state's Schedule SC has used the 60%, $30,000 and $4,000 figures since at least the 2023 tax year, and many older guides have not caught up.
 
 ## Who Qualifies
 
-To be eligible, all of the following must be true:
+Under the Department of Revenue's rules, you qualify if all of the following are true:
 
-**Primary residence.** The property must be your primary residence — not a rental, vacation home, or second property. If you rent out a portion of your home, only the owner-occupied portion qualifies.
+**You own the home.** You must hold legal title to residential property in Massachusetts.
 
-**Existing system.** The credit applies to repair or replacement of an existing system, not new construction.
+**It's your principal residence.** You have to live there. A rental you don't occupy, a vacation home, or a second property doesn't qualify.
 
-**Failing or ordered upgraded.** The system must have been found to be failing under Title 5 (310 CMR 15.000) or ordered to be upgraded by the Board of Health or DEP. A system that passes Title 5 but that you choose to upgrade voluntarily does not qualify.
+**You aren't a dependent.** You can't be claimed as a dependent on someone else's return.
 
-**Income limits.** Your Massachusetts household income (adjusted gross income on your MA state return) must be at or below $75,000 to receive the full credit. The credit phases out between $75,000 and $125,000. Above $125,000, no credit is available.
+**The system failed or the work was required.** The credit covers repairing or replacing a failed cesspool or septic system. Since the 2024 tax year it also covers repairs, replacements, upgrades or sewer connections required by Title 5 (310 CMR 15.000) or by a DEP watershed permit.
 
-The income phase-out works proportionally: at $100,000 household income (halfway through the phase-out range), you'd receive 50% of the maximum credit — up to $3,000 total instead of $6,000.
+**There is no income limit in the state's rules.** Your income matters only in a practical sense: the credit offsets state income tax, so the more tax you owe each year, the faster you use it up.
 
-If you're in the phase-out range and need to act fast, a failed Title 5 inspection doesn't wait for tax planning. If your household income falls between $75,000 and $125,000 and your Board of Health has ordered a repair, you still need to move quickly — the BOH will set a compliance deadline regardless of your financial situation. In this case, the [MassHousing Septic Loan](#the-masshousing-septic-loan-program) is worth looking at immediately even if your tax credit will be reduced or eliminated. The loan has more generous income limits than the credit, so you may qualify for financing even if the credit phases out entirely for you. A partial credit is still worth claiming — at $90,000 household income you'd still receive roughly $3,000 total over four years, which is real money on a $20,000+ repair bill. Get the contractor lined up and the permit pulled first. Sort out the financing and tax strategy in parallel.
+If you co-own the home, each owner who meets the requirements can claim a share based on the costs they actually paid. Part-year residents can qualify as long as the property is their owner-occupied principal residence in Massachusetts.
+
+A failed Title 5 inspection doesn't wait for tax planning. Your Board of Health will set a deadline for the repair regardless of your finances, so get an engineer and an installer lined up first and sort out the credit and any [financing](#the-masshousing-septic-loan-program) in parallel.
 
 ## What Qualifies as a "Repair or Replacement"
 
-The following types of work qualify for the credit:
+The state describes qualifying costs as what you paid to bring a failed system into compliance. That includes:
 
-- Full system replacement (tank, distribution box, leach field)
-- Cesspool conversion to a compliant septic system
-- Leach field replacement or expansion ordered due to Title 5 failure
-- Distribution box replacement as part of a permitted repair
-- Pump system installation as part of a Title 5 remediation
+- Repairing or replacing a failed cesspool or septic system
+- Installing an upgraded, alternative, or shared system as the fix
+- Connecting to a municipal sewer system when that's required by a court order, consent order, or similar mandate (generally only the cost of connecting your property to the public sewer line)
+- Since the 2024 tax year, upgrades or sewer connections required by Title 5 or a DEP watershed permit
 
+**What generally does NOT qualify:**
 
-**What does NOT qualify:**
+- Routine pumping and maintenance, which is upkeep and not a repair or replacement
+- A septic system for new construction
+- Work on property that isn't your principal residence
+- Optional upgrades to a system that hasn't failed and isn't under a requirement to be upgraded
 
-- Routine septic pumping — this is maintenance, not repair
-- Title 5 inspection fees (the inspection itself is not a repair)
-- New construction septic systems
-- Systems on rental properties or vacation homes
-- Voluntary upgrades on systems that passed Title 5
-- Emergency pump-outs that don't involve permitted repairs
-
-The line between qualifying and non-qualifying work is whether the repair was required because of a Title 5 failure or regulatory order, and whether it involved a Board of Health permit.
+If you're not sure whether your project counts, ask your Board of Health whether the work is required and ask a tax preparer before you file.
 
 ## How to Claim the Credit
 
-**Step 1: Get the Title 5 documentation.**
-You need the Title 5 inspection report showing the system failed or has a condition requiring repair. This report is filed with the Board of Health and you can request a copy.
+**Step 1: Finish the work and get your Certificate of Compliance.**
+When the repaired or replaced system passes, the Board of Health issues a Certificate of Compliance. If you don't have one, the state accepts a verification letter from your city or town.
 
-**Step 2: Obtain the Board of Health permit.**
-Any qualifying repair or replacement requires a permit from the local BOH. Keep this permit on file — it's part of your documentation package.
+**Step 2: Keep your cost records.**
+Hold on to the contractor's invoices and proof of what you paid. The credit is based on your actual costs.
 
-**Step 3: Retain contractor documentation.**
-Get itemized invoices from your licensed contractor showing what was repaired or replaced, the date(s) of work, and the total cost. The contractor must be licensed under Massachusetts Title 5 regulations.
+**Step 3: Fill out Schedule SC.**
+Schedule SC is the Massachusetts form that calculates the credit. It walks through your costs, applies the $30,000 cap and the 60% rate, and limits the current year to $4,000.
 
-**Step 4: File Schedule SC with your MA state return.**
-The credit is claimed on Massachusetts Schedule SC (Septic Credit). You file this with your Form 1 (Massachusetts individual income return) in the first year of the credit and in each subsequent year until the $6,000 maximum is reached.
+**Step 4: Enter the credit on Schedule CMS.**
+The amount from Schedule SC goes on Schedule CMS using the credit code SEPTIC, and both schedules are filed with your Form 1 (or Form 1-NR/PY). If Schedule SC is missing, the credit is disallowed.
 
-Starting in the first tax year after the work is completed (or in the year it's completed if after January 1), you can claim up to $1,500. You continue claiming $1,500 per year for up to four years.
+**Step 5: Claim the rest in later years.**
+If your credit is more than $4,000, or more than the tax you owe, file Schedule SC again each year to use the remainder. You have up to five tax years after the first year.
 
-**Example:** Work is completed in 2026. You spent $18,000 on a qualifying replacement. You claim $1,500 on your 2026 MA return, $1,500 on your 2027 return, $1,500 on your 2028 return, and $1,500 on your 2029 return. Total credit: $6,000.
+**Example 1:** You finish an $18,000 replacement in 2026. The credit is 60% of $18,000, or $10,800. You claim $4,000 on your 2026 return, $4,000 on your 2027 return, and the last $2,800 on your 2028 return.
 
-If you spent only $3,000 on a qualifying leach field repair, your maximum credit is $3,000 (100% of qualified expenses up to the cap), taken at $1,500/year over two years.
+**Example 2:** You finish a $35,000 replacement in 2026. Only $30,000 counts, so the credit is $18,000. You claim $4,000 a year for 2026 through 2029 and the final $2,000 for 2030.
+
+**Example 3:** You pay $5,000 for a qualifying leach field repair. The credit is $3,000, which fits under the $4,000 annual limit, so you can take it all in one year if you owe at least that much in state income tax.
 
 ## The MassHousing Septic Loan Program
 
-The Septic Tax Credit reduces your tax liability over four years — but you still need to pay the contractor upfront. For many homeowners, a $20,000+ repair bill is not something they can easily absorb out of pocket.
+The tax credit comes back to you over several years, but the contractor needs to be paid up front. For many homeowners a $20,000 or larger bill isn't something they can cover out of pocket.
 
-The MassHousing Septic Loan Program (formally the Title 5 Septic Repair Loan) is designed for exactly this situation. Key features:
+MassHousing's Septic Repair Loan Program, run with the Department of Environmental Protection and local lenders, is built for that situation:
 
-- **Loan amounts:** Up to $25,000
-- **Terms:** Up to 20 years repayment
-- **Interest rate:** Below-market, fixed rate (current rates vary — contact MassHousing or a participating lender)
-- **Eligible properties:** Owner-occupied primary residences
-- **Income limits:** More generous than the tax credit — higher-income homeowners who don't qualify for the full tax credit may still qualify for the loan
-- **Administration:** Through participating lenders statewide
+- **Loan amounts:** $1,000 to $25,000
+- **Interest:** low-interest and no-interest loans, with the rate depending on household income
+- **Income limits:** these apply and MassHousing updates them periodically, so check the current table before assuming you're over or under
+- **Process:** you apply through a participating lender, and MassHousing services the loan
 
-The loan is a separate program from the tax credit. You apply through a participating bank or credit union, not directly through MassHousing. Contact MassHousing (617-854-1000 or masshousing.com) for a list of participating lenders.
+Current rates, income limits and the lender list are at [masshousing.com/septic](https://www.masshousing.com/septic).
+
+Some towns also offer betterment loans for septic repairs through the state's Community Septic Management Program. Your Board of Health can tell you whether your town has one.
 
 ## Stacking Both Programs
 
-Here's a practical example of using both the MassHousing loan and the tax credit together for a typical Franklin County system replacement:
+You can use a loan to pay for the work and still claim the tax credit. There's one rule to know: the credit is reduced by any interest subsidy you receive from a below-market loan or betterment, whether it comes from the state, your town, or another source. Schedule SC has a section for working out that amount.
 
-**Scenario:** $22,000 system replacement in Greenfield. Household income: $65,000. System failed Title 5.
+Here's how it looks for a typical Franklin County replacement:
 
-- Take a MassHousing Septic Loan for the full $22,000 at a below-market rate over 15 years
-- Claim $1,500/year in MA state tax credit for 4 years = $6,000 total credit
-- Apply the $1,500/year credit to reduce your actual tax payments each year
+**Scenario:** a $22,000 system replacement in Greenfield after a failed Title 5 inspection.
 
-Effective net cost after credits: $22,000 - $6,000 = $16,000 in principal, financed at below-market rate over 15 years. Monthly payment on a $22,000 loan at 4% over 15 years is roughly $163/month. With the $1,500/year credit offsetting taxes, the practical net cost is significantly lower.
+- A septic repair loan covers the contractor's bill up front
+- The credit before any subsidy reduction is 60% of $22,000, or $13,200
+- You claim it at up to $4,000 a year, which takes four tax years
+
+Even after the subsidy reduction, the two together bring the real cost of the project down a long way. A tax preparer can run the exact numbers for your loan.
 
 ## Talk to a Tax Professional
 
-The credit rules have specifics around income calculation, carryforward limitations, and qualifying expenses that can affect your outcome. While this article lays out the general rules, consult a Massachusetts CPA or tax preparer before filing — especially if your income is in the phase-out range or if your repair involved multiple components with mixed qualifying status.
+This article lays out the general rules as published by the Massachusetts Department of Revenue, but the details of your return matter, especially if you co-own the home, used a subsidized loan, or had work done that mixes required and optional items. Check with a Massachusetts CPA or tax preparer before filing.
 
-The Board of Health in your town can also answer questions about whether a specific repair type would require a permit (which is a prerequisite for the credit). Call them before starting work.
+The Board of Health in your town can also tell you whether a specific repair is required and what paperwork you'll receive when it's done. Call them before starting work.

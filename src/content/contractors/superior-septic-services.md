@@ -2,13 +2,13 @@
 name: "Superior Septic Services"
 slug: superior-septic-services
 tier: free
-location: "Greenfield"
+location: "South Deerfield"
 county: franklin
 inCounty: true
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
+phone: "(413) 530-5369"
 website: null
 email: null
 services:
@@ -22,9 +22,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Superior Septic Services is a Greenfield-based pumping and inspection company offering septic pumping, Title 5 inspections, and filter cleaning. Note that their current operational status is uncertain - we recommend calling ahead to confirm they're taking new customers before scheduling service.
+  Superior Septic Services LLC is a septic tank cleaning company on River Road in South Deerfield.
 
-  They serve three towns in the Greenfield area, making them a local option for routine maintenance needs if confirmed active.
+  We have not confirmed their current services or hours with the business, so call ahead before scheduling.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -35,7 +35,7 @@ sources:
   - yelp
 multiSourceVerified: false
 flagged: true
-flagNotes: "Yelp listing shows possibly closed — verify before calling"
-status: possibly-closed
+flagNotes: "Earlier research suggested this business might be closed. The Better Business Bureau lists Superior Septic Services LLC in South Deerfield with this phone number - call to confirm they are operating."
+status: needs-phone-verification
 lastVerified: null
 ---

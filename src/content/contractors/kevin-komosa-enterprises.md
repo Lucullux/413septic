@@ -2,7 +2,7 @@
 name: "Kevin Komosa Enterprises"
 slug: kevin-komosa-enterprises
 tier: free
-location: "Northfield"
+location: "South Deerfield"
 county: franklin
 inCounty: true
 yearsInBusiness: null
@@ -11,22 +11,15 @@ owner: null
 phone: null
 website: null
 email: null
-services:
-  - septic-pumping
-  - title-5-inspection
+services: []
 townsServed:
-  - northfield
-  - bernardston
-  - gill
-  - montague
-  - erving
-  - orange
+  - deerfield
 licensedIn: []
 description: null
 longDescription: |
-  Kevin Komosa Enterprises is a Northfield-based pumping and inspection service covering six towns in the eastern part of Franklin County, near the New Hampshire border. They offer septic pumping and Title 5 inspections - a focused scope that suits homeowners with straightforward maintenance needs.
+  Kevin Komosa Enterprises LLC is a South Deerfield contractor on Greenfield Road, listed publicly for landscape, excavating and construction work.
 
-  Their location in Northfield makes them particularly accessible to homeowners in the Connecticut River valley towns on the eastern edge of the county.
+  We have not confirmed that they take on septic work. Call to ask before counting on them for a septic project.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -37,7 +30,7 @@ sources:
   - local-referral
 multiSourceVerified: false
 flagged: true
-flagNotes: "Limited online presence — phone verification needed"
+flagNotes: "Publicly listed as a landscape, excavating and construction contractor. Septic services have not been confirmed."
 status: needs-phone-verification
 lastVerified: null
 ---

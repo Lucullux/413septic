@@ -8,7 +8,7 @@ const contractors = defineCollection({
     slug: z.string(),
     tier: z.enum(['free', 'claimed', 'featured']).default('free'),
     location: z.string(),
-    county: z.enum(['franklin', 'hampshire', 'hampden']),
+    county: z.enum(['franklin', 'hampshire', 'hampden', 'worcester', 'other']),
     inCounty: z.boolean().default(false),
     yearsInBusiness: z.number().nullable().optional(),
     established: z.number().nullable().optional(),

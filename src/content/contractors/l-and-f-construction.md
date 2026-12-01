@@ -2,7 +2,7 @@
 name: "L & F Construction"
 slug: l-and-f-construction
 tier: free
-location: "Orange"
+location: "Leverett"
 county: franklin
 inCounty: true
 yearsInBusiness: null
@@ -18,18 +18,13 @@ services:
   - leach-field-repair
   - pump-replacement
 townsServed:
-  - orange
-  - erving
-  - new-salem
-  - warwick
-  - wendell
-  - northfield
+  - leverett
 licensedIn: []
 description: null
 longDescription: |
-  L & F Construction is an Orange-based contractor offering septic system installation, replacement, perc testing, leach field repair, and pump replacement across six towns in the southeastern portion of Franklin County. Note that their operational status is currently unconfirmed - we recommend verifying they're active before scheduling.
+  L & F Construction is a site-work contractor on Long Plain Road in Leverett. Its business listing describes work such as gravel driveways and water and sewer connections in the Leverett area.
 
-  For homeowners in Orange and surrounding towns looking for a local excavating contractor for septic system work, L & F covers the core services needed for both new construction and failing system replacement.
+  The septic services shown on this page have not been confirmed with the business, so call to ask what septic work they take on.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -39,8 +34,8 @@ specialties: null
 sources:
   - google-maps
 multiSourceVerified: false
-flagged: false
-flagNotes: null
-status: active
+flagged: true
+flagNotes: "Septic services and service area have not been confirmed with the business."
+status: needs-phone-verification
 lastVerified: null
 ---

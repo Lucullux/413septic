@@ -1,23 +1,20 @@
 ---
 name: "F.A. Moschetti & Sons"
 slug: fa-moschetti-and-sons
-tier: claimed
-location: "Sunderland"
-county: franklin
-inCounty: true
-yearsInBusiness: 50
-established: 1974
+tier: free
+location: "Templeton"
+county: worcester
+inCounty: false
+yearsInBusiness: 64
+established: 1962
 owner: null
-phone: null
+phone: "(978) 939-8645"
 website: null
 email: null
 services:
-  - system-replacement
-  - new-system-installation
-  - perc-test
-  - leach-field-repair
-  - cesspool-conversion
   - septic-pumping
+  - title-5-inspection
+  - new-system-installation
 townsServed:
   - sunderland
   - deerfield
@@ -29,9 +26,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  F.A. Moschetti & Sons is one of Franklin County's longest-standing septic contractors, with over 50 years of operation in the Pioneer Valley. Based in Sunderland, they handle the full range of septic system work - from new installations and full system replacements to perc testing, leach field repair, and cesspool-to-septic conversions.
+  F.A. Moschetti & Sons is a family-owned and operated business in Templeton that has served Worcester County, Franklin County and southern New Hampshire since 1962.
 
-  Their decades of experience working in this specific region means they understand local soil conditions, BOH requirements, and the particular challenges that come with western Massachusetts terrain. For homeowners dealing with aging systems or planning significant property changes, Moschetti is a well-established name worth contacting.
+  Their listed specialties include septic tank pumping, Title 5 inspections, septic tank installations and septic repairs. Templeton sits east of Franklin County, so they are closest to the Orange side of the county.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -42,9 +39,9 @@ sources:
   - google-maps
   - local-referral
   - angi
-multiSourceVerified: true
-flagged: false
-flagNotes: null
+multiSourceVerified: false
+flagged: true
+flagNotes: "Based in Templeton (Worcester County). The company lists Franklin County in its service area - confirm coverage for your town."
 status: active
 lastVerified: null
 ---

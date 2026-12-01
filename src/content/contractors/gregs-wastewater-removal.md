@@ -2,19 +2,18 @@
 name: "Greg's Wastewater Removal"
 slug: gregs-wastewater-removal
 tier: free
-location: "Gill"
+location: "South Deerfield"
 county: franklin
 inCounty: true
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
-website: null
+phone: "(413) 665-3989"
+website: "https://gregswastewaterremoval.com"
 email: null
 services:
   - septic-pumping
   - title-5-inspection
-  - effluent-filter-cleaning
 townsServed:
   - gill
   - montague
@@ -26,19 +25,19 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Greg's Wastewater Removal is a Gill-based septic service handling pumping, Title 5 inspections, and effluent filter cleaning across seven Franklin County towns. The inclusion of filter cleaning alongside pumping and inspection services suggests a maintenance-focused operation that goes a step beyond the basics.
+  Greg's Wastewater Removal is a septic service company at 239 Greenfield Road in South Deerfield that has been in business for over 30 years. They serve most of Franklin County and parts of Hampshire County, for both homes and businesses.
 
-  Based in Gill on the Connecticut River, they're positioned to serve both the river valley towns and surrounding communities efficiently.
+  Along with septic service and personalized maintenance schedules, they perform Title 5 inspections for homeowners and real estate sales. Office hours are Monday through Friday, 8 AM to 5 PM.
 photos: null
 emergencyService: false
 portableToilets: false
 soilEvaluator: false
-titleVInspector: false
+titleVInspector: true
 specialties: null
 sources:
   - google-maps
   - yelp
-multiSourceVerified: true
+multiSourceVerified: false
 flagged: false
 flagNotes: null
 status: active

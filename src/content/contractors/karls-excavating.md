@@ -2,13 +2,13 @@
 name: "Karl's Excavating"
 slug: karls-excavating
 tier: free
-location: "Shelburne"
-county: franklin
-inCounty: true
+location: "Hadley"
+county: hampshire
+inCounty: false
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
+phone: "(413) 259-8170"
 website: null
 email: null
 services:
@@ -27,9 +27,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Karl's Excavating operates out of Shelburne and handles septic system installation, replacement, leach field repair, and perc testing across seven towns in the northern part of the county. As an excavating-focused operation, they're oriented toward ground-up system work rather than routine maintenance.
+  Karl's Excavating Inc. is an excavation contractor on River Drive in Hadley, listed in public business directories under septic tanks and systems.
 
-  Their Shelburne base gives them natural coverage across the Deerfield River corridor towns - Buckland, Charlemont, and surrounding communities where excavating contractors with local familiarity are valuable.
+  Hadley is just south of Franklin County. The services and towns shown on this page have not been confirmed with the business, so ask about your town and your project when you call.
 photos: null
 emergencyService: false
 portableToilets: false
@@ -39,8 +39,8 @@ specialties: null
 sources:
   - google-maps
 multiSourceVerified: false
-flagged: false
-flagNotes: null
+flagged: true
+flagNotes: "Based in Hadley (Hampshire County). Franklin County coverage has not been confirmed - call before relying on this listing."
 status: active
 lastVerified: null
 ---
