@@ -57,3 +57,15 @@
     color: #28572a;
   }
 }
+
+/* Page containers match the header width, so hold running text to a readable line length. */
+@layer base {
+  main :where(p, li) {
+    max-width: 78ch;
+  }
+  main :where(.text-center) :where(p),
+  main :where(p.text-center) {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

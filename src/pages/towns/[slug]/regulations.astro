@@ -32,7 +32,7 @@ const schema = {
   description={data.regulationsMetaDescription ?? `Local septic regulations for ${data.name}, MA. Board of Health contacts, Title 5 requirements, and any local additions. ${data.hasLocalSepticRegs ? 'Stricter local rules apply.' : ''}`}
   schema={schema}
 >
-  <div class="max-w-3xl mx-auto px-4 py-8">
+  <div class="max-w-6xl mx-auto px-4 py-8 *:max-w-3xl">
     <Breadcrumbs crumbs={[
       { label: 'Home', href: '/' },
       { label: 'Towns', href: '/towns/' },

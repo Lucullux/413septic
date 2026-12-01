@@ -57,7 +57,7 @@ if (data.hasFAQ && data.faqItems && data.faqItems.length > 0) {
   ogType="article"
   schema={schemaItems}
 >
-  <div class="max-w-3xl mx-auto px-4 py-8">
+  <div class="max-w-6xl mx-auto px-4 py-8">
     <Breadcrumbs crumbs={[
       { label: 'Home', href: '/' },
       { label: 'Articles', href: '/articles/' },
@@ -73,9 +73,11 @@ if (data.hasFAQ && data.faqItems && data.faqItems.length > 0) {
 
     <h1 class="text-3xl font-extrabold text-gray-900 mb-6">{data.title}</h1>
 
-    <!-- Table of contents -->
+    <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-12">
+    <div class="min-w-0">
+    <!-- Table of contents (small screens) -->
     {topLevelHeadings.length >= 3 && (
-      <div class="bg-earth-50 border border-earth-200 rounded-lg p-4 mb-6 text-sm">
+      <div class="lg:hidden bg-earth-50 border border-earth-200 rounded-lg p-4 mb-6 text-sm">
         <p class="font-semibold text-gray-700 mb-2">In this article:</p>
         <ol class="list-decimal list-inside space-y-1 text-forest-700">
           {topLevelHeadings.map(h => (
@@ -152,5 +154,26 @@ if (data.hasFAQ && data.faqItems && data.faqItems.length > 0) {
 
     {data.showPumpReminderCTA && <PumpReminderForm compact={true} />}
 
+    </div>
+    <aside class="hidden lg:block">
+      <div class="sticky top-6 space-y-6 text-sm">
+        {topLevelHeadings.length >= 3 && (
+          <nav aria-label="In this article">
+            <p class="font-semibold text-gray-800 mb-2">In this article</p>
+            <ol class="space-y-1.5 border-l border-earth-200 pl-4">
+              {topLevelHeadings.map(h => (
+                <li><a href={`#${h.slug}`} class="text-gray-600 hover:text-forest-800 hover:underline">{h.text}</a></li>
+              ))}
+            </ol>
+          </nav>
+        )}
+        <div class="border-t border-earth-200 pt-5">
+          <p class="font-semibold text-gray-800 mb-1">Need someone to do the work?</p>
+          <p class="text-gray-600 mb-3">See which contractors serve your town.</p>
+          <a href="/directory/" class="inline-block bg-forest-700 hover:bg-forest-800 text-white px-4 py-2 rounded font-medium transition-colors">Find a contractor</a>
+        </div>
+      </div>
+    </aside>
+    </div>
   </div>
 </BaseLayout>
