@@ -13,7 +13,7 @@ bohMeetingSchedule: null
 healthServiceProvider: independent
 hasLocalSepticRegs: true
 localRegsConfirmed: true
-localRegsSource: "Sunderland Board of Health — confirmed local design standards more stringent than Title 5"
+localRegsSource: "Sunderland Board of Health - confirmed local design standards more stringent than Title 5"
 watershedOverlay: false
 watershedDetails: null
 onlinePresenceQuality: limited
@@ -32,14 +32,14 @@ Sunderland is a Franklin County town in the Connecticut River valley, home to ap
 
 Sunderland maintains its own independent **Board of Health**. The Board is known for being active and approachable, and it enforces both state Title 5 requirements and the town's own local design standards.
 
-## Local Regulations — Stricter Design Standards
+## Local Regulations - Stricter Design Standards
 
 Sunderland's Board of Health has adopted **local design standards for septic systems that exceed Title 5 minimums**. This reflects the town's concern for groundwater quality in the Connecticut River valley, where agricultural activity and dense land use create heightened sensitivity to septic system performance.
 
 What homeowners and designers need to know:
 - Local design standards are in effect and must be complied with in addition to Title 5
 - Designers and engineers working in Sunderland should obtain the current text of the local regulations from the Board of Health before preparing plans
-- The Board is described as active and approachable — contacting them early in the process is encouraged and will help you understand exactly what applies to your project
+- The Board is described as active and approachable - contacting them early in the process is encouraged and will help you understand exactly what applies to your project
 - Systems designed to the Title 5 minimum alone will likely not be approved
 
 As of our last verification, the specific details of Sunderland's local standards (beyond the confirmed fact that they are stricter than Title 5) should be confirmed directly with the Board of Health, as regulations may have been updated.
@@ -60,4 +60,4 @@ Sunderland has a substantial rental housing market given its proximity to UMass 
 
 As of our last verification, specific contact details for the Sunderland Board of Health were not confirmed in our records. Contact Sunderland Town Hall for current BOH phone, email, address, and meeting schedule.
 
-> **Important for homeowners:** Sunderland has confirmed local regulations beyond Title 5. Your engineer must be familiar with these requirements. The Board is approachable — reach out to them early and ask for their current regulations in writing.
+> **Important for homeowners:** Sunderland has confirmed local regulations beyond Title 5. Your engineer must be familiar with these requirements. The Board is approachable - reach out to them early and ask for their current regulations in writing.

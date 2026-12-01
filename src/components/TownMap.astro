@@ -1,0 +1,99 @@
+---
+// Schematic map of Franklin County. Each town sits roughly where it does on
+// a real map (north at the top), but tiles are not drawn to scale.
+interface Town {
+  slug: string;
+  name: string;
+  contractorCount: number;
+  hasLocalSepticRegs: boolean;
+}
+interface Props {
+  towns: Town[];
+}
+const { towns } = Astro.props;
+
+// [column, row], both starting at 1. Eight columns west to east, four rows north to south.
+const position: Record<string, [number, number]> = {
+  monroe: [1, 1], rowe: [2, 1], heath: [3, 1], colrain: [4, 1], leyden: [5, 1], bernardston: [6, 1], northfield: [7, 1], warwick: [8, 1],
+  charlemont: [2, 2], buckland: [3, 2], shelburne: [4, 2], greenfield: [5, 2], gill: [6, 2], erving: [7, 2], orange: [8, 2],
+  hawley: [2, 3], ashfield: [3, 3], conway: [4, 3], deerfield: [5, 3], montague: [6, 3], wendell: [7, 3], 'new-salem': [8, 3],
+  whately: [4, 4], sunderland: [5, 4], leverett: [6, 4], shutesbury: [7, 4],
+};
+const placed = towns.filter(t => position[t.slug]);
+---
+
+<div class="hidden md:block">
+  <div class="flex items-center justify-between text-xs text-gray-500 mb-2 px-1">
+    <span>Vermont and New Hampshire</span>
+    <span class="uppercase tracking-widest">North</span>
+    <span>&nbsp;</span>
+  </div>
+  <div class="town-map" role="list" aria-label="Map of Franklin County towns">
+    {placed.map(t => (
+      <a
+        role="listitem"
+        href={`/towns/${t.slug}/`}
+        class="town-tile"
+        style={`grid-column:${position[t.slug][0]};grid-row:${position[t.slug][1]};`}
+      >
+        <span class="town-tile-name">{t.name}</span>
+        <span class="town-tile-meta">
+          {t.contractorCount} listed
+          {t.hasLocalSepticRegs && <span class="town-tile-dot" title="Local rules beyond Title 5"></span>}
+        </span>
+      </a>
+    ))}
+  </div>
+  <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500 mt-3 px-1">
+    <span class="inline-flex items-center gap-1.5"><span class="town-tile-dot"></span> Town has septic rules beyond state Title 5</span>
+    <span>Schematic map. Towns are placed roughly where they sit in the county, not to scale.</span>
+  </div>
+</div>
+
+<style>
+  .town-map {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 4px;
+  }
+  .town-tile {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 76px;
+    padding: 9px 10px;
+    background: #fff;
+    border: 1px solid var(--color-earth-200);
+    border-radius: 3px;
+    color: #1f2937;
+    text-decoration: none;
+    transition: background-color 120ms, border-color 120ms;
+  }
+  .town-tile:hover,
+  .town-tile:focus-visible {
+    background: var(--color-forest-50);
+    border-color: var(--color-forest-500);
+    color: var(--color-forest-900);
+  }
+  .town-tile-name {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.15;
+  }
+  .town-tile-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #6b7280;
+  }
+  .town-tile-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-accent-500);
+  }
+</style>

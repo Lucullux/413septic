@@ -60,7 +60,7 @@ const schema = {
         <div>
           <span class="text-gray-500">Municipal sewer:</span>{' '}
           <span class="font-medium">
-            {data.hasMunicipalSewer && !data.partialSewer ? 'Yes (full)' : data.partialSewer ? 'Partial' : 'No — septic required'}
+            {data.hasMunicipalSewer && !data.partialSewer ? 'Yes (full)' : data.partialSewer ? 'Partial' : 'No - septic required'}
           </span>
         </div>
         <div>
@@ -111,7 +111,7 @@ const schema = {
       </h2>
       {contractors.length > 0
         ? (
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white border border-earth-200 rounded-md divide-y divide-earth-100 overflow-hidden">
             {contractors.map(c => (
               <ContractorCard
                 name={c.data.name}
@@ -132,7 +132,7 @@ const schema = {
           </div>
         )
         : (
-          <p class="text-gray-500 text-sm">No contractors specifically listed for {data.name} yet. <a href="/directory/" class="text-forest-700 hover:underline">Browse all directory listings</a> — many contractors serve the full region.</p>
+          <p class="text-gray-500 text-sm">No contractors specifically listed for {data.name} yet. <a href="/directory/" class="text-forest-700 hover:underline">Browse all directory listings</a> - many contractors serve the full region.</p>
         )
       }
     </div>

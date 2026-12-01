@@ -88,6 +88,16 @@ if (data.hasFAQ && data.faqItems && data.faqItems.length > 0) {
     <!-- Article body -->
     <div class="prose prose-sm prose-headings:text-gray-900 prose-a:text-forest-700 max-w-none mb-8">
       <Content />
+      {data.sources && data.sources.length > 0 && (
+        <section class="mt-10 pt-6 border-t border-earth-200">
+          <h2 id="sources">Sources</h2>
+          <ul>
+            {data.sources.map((s) => (
+              <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
 
     {data.showDirectoryCTA && (

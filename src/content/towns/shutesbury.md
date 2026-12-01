@@ -34,7 +34,7 @@ Shutesbury maintains its own independent **Board of Health**, which is responsib
 
 ## Quabbin Watershed Overlay
 
-Shutesbury's location within the Quabbin watershed — which supplies drinking water to millions of people across eastern Massachusetts — means that septic system design and placement may be subject to oversight by the **Massachusetts Department of Conservation and Recreation (DCR)** in addition to the standard Title 5 requirements.
+Shutesbury's location within the Quabbin watershed - which supplies drinking water to millions of people across eastern Massachusetts - means that septic system design and placement may be subject to oversight by the **Massachusetts Department of Conservation and Recreation (DCR)** in addition to the standard Title 5 requirements.
 
 Key implications:
 - Properties near Quabbin tributaries, wetlands, or within defined watershed protection zones may face additional setback requirements

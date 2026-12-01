@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 
 interface Contractor {
   name: string;
@@ -48,73 +48,42 @@ const serviceLabels: Record<string, string> = {
 };
 
 function ContractorCard({ c }: { c: Contractor }) {
-  const tierBadge = c.tier === 'featured'
-    ? <span style={{ background: '#ea6c0a', color: 'white', fontSize: '11px', fontWeight: 700, padding: '2px 7px', borderRadius: '4px', textTransform: 'uppercase', letterSpacing: '0.05em', marginRight: '6px' }}>Featured</span>
-    : c.tier === 'claimed'
-    ? <span style={{ background: '#316d33', color: 'white', fontSize: '11px', fontWeight: 600, padding: '2px 7px', borderRadius: '4px', marginRight: '6px' }}>Verified</span>
-    : null;
+  const loc = c.location.includes(',') ? c.location : `${c.location}, MA`;
+  const services = c.services.map(s => serviceLabels[s] ?? s);
+  const notes = [
+    c.emergencyService ? '24/7 emergency' : null,
+    c.yearsInBusiness ? `${c.yearsInBusiness}+ years` : null,
+  ].filter(Boolean);
+  const warning = c.status === 'possibly-closed'
+    ? 'May be closed. Call to confirm.'
+    : c.flagged ? 'Not yet confirmed. Call to verify.' : null;
 
   return (
     <div style={{
-      background: 'white',
-      border: c.tier === 'featured' ? '1.5px solid #ea6c0a' : '1px solid #e5e7eb',
-      borderRadius: '8px',
-      padding: '16px',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '10px',
-      boxShadow: '0 1px 3px rgba(0,0,0,0.05)',
+      display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '6px 24px',
+      padding: '14px 16px', borderBottom: '1px solid #f2ebe0',
+      borderLeft: c.tier === 'featured' ? '3px solid #ea6c0a' : '3px solid transparent',
     }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '8px' }}>
-        <div>
-          <div style={{ marginBottom: '2px' }}>{tierBadge}
-            {c.multiSourceVerified && c.tier === 'free' && (
-              <span style={{ fontSize: '11px', background: '#f0fdf4', color: '#166534', border: '1px solid #bbf7d0', padding: '2px 7px', borderRadius: '4px' }}>✓ Multi-source</span>
-            )}
-          </div>
-          <a href={`/directory/${c.slug}/`} style={{ fontSize: '17px', fontWeight: 700, color: '#28572a', textDecoration: 'none' }}>
-            {c.name}
-          </a>
-          <div style={{ fontSize: '13px', color: '#6b7280', marginTop: '2px' }}>{c.location.includes(',') ? c.location : `${c.location}, MA`}</div>
+      <div style={{ flex: '1 1 250px', minWidth: 0 }}>
+        <a href={`/directory/${c.slug}/`} style={{ fontFamily: 'var(--font-heading)', fontSize: '17px', fontWeight: 600, color: '#1f2937', textDecoration: 'none' }}>
+          {c.name}
+        </a>
+        {c.tier === 'featured' && <span style={{ marginLeft: '8px', fontSize: '11px', fontWeight: 700, color: '#c45c08', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Featured</span>}
+        {c.tier === 'claimed' && <span style={{ marginLeft: '8px', fontSize: '11px', fontWeight: 600, color: '#316d33', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Verified</span>}
+        <div style={{ fontSize: '13px', color: '#6b7280', marginTop: '2px' }}>
+          {loc}{notes.length > 0 ? ` · ${notes.join(' · ')}` : ''}
         </div>
       </div>
-
-      {c.description && (
-        <p style={{ fontSize: '13px', color: '#4b5563', margin: 0, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
-          {c.description}
-        </p>
-      )}
-
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px' }}>
-        {c.services.slice(0, 6).map(s => (
-          <span key={s} style={{ background: '#faf7f2', border: '1px solid #e4d5bf', color: '#5e402d', fontSize: '11px', padding: '2px 8px', borderRadius: '999px' }}>
-            {serviceLabels[s] ?? s}
-          </span>
-        ))}
-        {c.services.length > 6 && <span style={{ fontSize: '11px', color: '#9ca3af' }}>+{c.services.length - 6} more</span>}
+      <div style={{ flex: '2 1 280px', fontSize: '13px', color: '#4b5563', lineHeight: 1.5 }}>
+        {services.length > 0 ? services.join(', ') : 'Services not yet confirmed'}
+        {warning && <div style={{ fontSize: '12px', color: '#92400e', marginTop: '3px' }}>{warning}</div>}
       </div>
-
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: '8px', borderTop: '1px solid #f3f4f6', marginTop: 'auto' }}>
-        <div style={{ fontSize: '12px', color: '#6b7280', display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-          {c.emergencyService && <span style={{ color: '#dc2626', fontWeight: 600 }}>⚡ 24/7 Emergency</span>}
-          {c.yearsInBusiness && <span>{c.yearsInBusiness}+ yrs</span>}
-          <span>{c.townsServed.length} towns</span>
-        </div>
-        <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-          {c.phone && (
-            <a href={`tel:${c.phone.replace(/\D/g, '')}`} style={{ fontSize: '13px', fontWeight: 600, color: '#316d33', textDecoration: 'none' }}>{c.phone}</a>
-          )}
-          <a href={`/directory/${c.slug}/`} style={{ fontSize: '12px', background: '#315c33', color: 'white', padding: '5px 12px', borderRadius: '5px', fontWeight: 500, textDecoration: 'none' }}>
-            View Profile
-          </a>
-        </div>
+      <div style={{ flex: '0 0 auto', marginLeft: 'auto', textAlign: 'right' }}>
+        {c.phone
+          ? <a href={`tel:${c.phone.replace(/\D/g, '')}`} style={{ fontSize: '15px', fontWeight: 600, color: '#28572a', textDecoration: 'none', whiteSpace: 'nowrap' }}>{c.phone}</a>
+          : <a href={`/directory/${c.slug}/`} style={{ fontSize: '13px', fontWeight: 600, color: '#28572a' }}>Request a quote</a>}
+        <div><a href={`/directory/${c.slug}/`} style={{ fontSize: '12px', color: '#6b7280' }}>Details</a></div>
       </div>
-
-      {(c.flagged || c.status === 'possibly-closed') && (
-        <p style={{ fontSize: '11px', color: c.status === 'possibly-closed' ? '#b91c1c' : '#92400e', background: c.status === 'possibly-closed' ? '#fef2f2' : '#fffbeb', border: `1px solid ${c.status === 'possibly-closed' ? '#fecaca' : '#fde68a'}`, borderRadius: '4px', padding: '4px 8px', margin: 0 }}>
-          {c.status === 'possibly-closed' ? '⚠ May be closed — verify before calling' : '⚠ Status unconfirmed — verify before calling'}
-        </p>
-      )}
     </div>
   );
 }
@@ -124,6 +93,15 @@ export default function DirectoryFilter({ contractors, towns, serviceOptions }: 
   const [serviceFilter, setServiceFilter] = useState('');
   const [emergencyOnly, setEmergencyOnly] = useState(false);
   const [search, setSearch] = useState('');
+
+  // Let other pages link straight to a filtered view, e.g. /directory/?town=conway&service=perc-test
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    const town = p.get('town'); const service = p.get('service'); const q = p.get('q');
+    if (town && towns.includes(town)) setTownFilter(town);
+    if (service && serviceOptions.some(s => s.slug === service)) setServiceFilter(service);
+    if (q) setSearch(q);
+  }, []);
 
   const filtered = useMemo(() => {
     return contractors.filter(c => {
@@ -211,7 +189,7 @@ export default function DirectoryFilter({ contractors, towns, serviceOptions }: 
       {featured.length > 0 && (
         <div style={{ marginBottom: '24px' }}>
           <p style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#c45c08', marginBottom: '10px' }}>Featured Listings</p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '14px' }}>
+          <div style={{ background: 'white', border: '1px solid #e4d5bf', borderRadius: '6px', overflow: 'hidden' }}>
             {featured.map(c => <ContractorCard key={c.slug} c={c} />)}
           </div>
         </div>
@@ -221,7 +199,7 @@ export default function DirectoryFilter({ contractors, towns, serviceOptions }: 
       {rest.length > 0 && (
         <div>
           {featured.length > 0 && <p style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#9ca3af', marginBottom: '10px' }}>All Listings</p>}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '14px' }}>
+          <div style={{ background: 'white', border: '1px solid #e4d5bf', borderRadius: '6px', overflow: 'hidden' }}>
             {rest.map(c => <ContractorCard key={c.slug} c={c} />)}
           </div>
         </div>

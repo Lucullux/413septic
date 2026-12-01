@@ -26,7 +26,7 @@ regulationsIntro: "Ashfield septic regulations are worth reviewing before a home
 
 
 
-Ashfield is a rural Franklin County town with no municipal sewer system. All properties rely on private septic systems, which are regulated under **Massachusetts Title 5** (310 CMR 15.000) — the statewide minimum standard for onsite sewage disposal.
+Ashfield is a rural Franklin County town with no municipal sewer system. All properties rely on private septic systems, which are regulated under **Massachusetts Title 5** (310 CMR 15.000) - the statewide minimum standard for onsite sewage disposal.
 
 ## Health Services
 

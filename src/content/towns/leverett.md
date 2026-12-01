@@ -13,7 +13,7 @@ bohMeetingSchedule: null
 healthServiceProvider: cphs
 hasLocalSepticRegs: true
 localRegsConfirmed: true
-localRegsSource: "CPHS / Leverett Board of Health — confirmed active local regulations and detailed review process"
+localRegsSource: "CPHS / Leverett Board of Health - confirmed active local regulations and detailed review process"
 watershedOverlay: false
 watershedDetails: null
 onlinePresenceQuality: limited
@@ -32,7 +32,7 @@ Leverett is a small rural community in central Franklin County with a strong tra
 
 Leverett's Board of Health services are administered through the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)**. However, Leverett's Board of Health is actively engaged in local regulatory oversight and maintains its own requirements on top of the CPHS standard process.
 
-## Local Regulations — Active and Detailed
+## Local Regulations - Active and Detailed
 
 Leverett's Board of Health is known for a **detailed and thorough review process**. The town has adopted local regulations that go beyond Title 5, and the Board takes an active role in reviewing applications.
 
@@ -40,7 +40,7 @@ What homeowners and designers should know:
 - **Local regulations are in effect** and must be complied with in addition to Title 5
 - The Board of Health review process in Leverett is more detailed than in many comparable towns
 - Applications may require additional documentation, site visits, or hearings compared to a straightforward Title 5 submission
-- The Board is engaged and knowledgeable — bring thorough, well-prepared applications
+- The Board is engaged and knowledgeable - bring thorough, well-prepared applications
 
 As of our last verification, the specific text of Leverett's local regulations should be obtained directly from CPHS or the Leverett Board of Health before beginning design work. Requirements may have been updated since our last review.
 
@@ -51,7 +51,7 @@ If you are planning septic work in Leverett:
 1. **Contact CPHS and the Leverett Board of Health early** to understand current local requirements
 2. Make sure your engineer or designer obtains a copy of Leverett's local regulations before preparing the design
 3. Budget additional time for the Board's detailed review process
-4. Come to any Board hearing well-prepared — Leverett's Board is engaged and will ask questions
+4. Come to any Board hearing well-prepared - Leverett's Board is engaged and will ask questions
 
 ## Permitting Process
 

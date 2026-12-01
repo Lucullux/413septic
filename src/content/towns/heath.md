@@ -34,7 +34,7 @@ Heath's Board of Health services are provided through the **Franklin Regional Co
 
 ## What Rules Apply
 
-As of our last verification, Heath does not have local septic regulations that exceed the Title 5 minimum standard. All septic work — new installations, repairs, and upgrades — must comply with Title 5 requirements:
+As of our last verification, Heath does not have local septic regulations that exceed the Title 5 minimum standard. All septic work - new installations, repairs, and upgrades - must comply with Title 5 requirements:
 
 - Soil evaluation and percolation testing before system design
 - Licensed engineer design submitted to the Board of Health

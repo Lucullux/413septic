@@ -11,6 +11,13 @@ relatedServices: [system-replacement, cesspool-conversion, leach-field-repair]
 relatedArticles: [system-replacement-cost-western-ma, buying-home-septic-western-ma, cesspool-vs-septic-upgrade]
 publishDate: "2026-03-29"
 updatedDate: "2026-12-01"
+sources:
+  - label: "Massachusetts Department of Revenue: Residential property tax credits"
+    url: "https://www.mass.gov/info-details/residential-property-tax-credits"
+  - label: "Massachusetts Department of Revenue: 2025 Schedule SC, Septic Credit"
+    url: "https://www.mass.gov/doc/2025-schedule-sc-septic-credit-for-repairing-or-replacing-a-failed-cesspool-or-septic-system/download"
+  - label: "MassHousing: Septic Repair Loan Program"
+    url: "https://www.masshousing.com/septic"
 hasFAQ: true
 faqItems:
   - question: "How much is the Massachusetts septic tax credit worth?"

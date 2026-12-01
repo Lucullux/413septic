@@ -27,8 +27,8 @@
   --color-accent-500: #ea6c0a;
   --color-accent-600: #c45c08;
 
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Public Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif;
 }
 
 @layer base {
@@ -41,6 +41,7 @@
     font-family: var(--font-heading);
     font-weight: 700;
     line-height: 1.2;
+    letter-spacing: -0.01em;
   }
   h2 {
     font-size: 30px;

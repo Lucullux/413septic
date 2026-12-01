@@ -1,25 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PumpReminderForm from '../components/PumpReminderForm.astro';
-import ServiceCard from '../components/ServiceCard.astro';
-import TownCard from '../components/TownCard.astro';
+import TownMap from '../components/TownMap.astro';
 import { getCollection } from 'astro:content';
 
 const allTowns = await getCollection('towns');
 const allServices = await getCollection('services');
 const allContractors = await getCollection('contractors');
 
-const featuredServices = allServices.filter(s =>
-  ['septic-pumping','title-5-inspection','perc-test','system-replacement','emergency-service','cesspool-conversion'].includes(s.data.slug)
-).sort((a, b) => {
-  const order = ['septic-pumping','title-5-inspection','system-replacement','emergency-service','perc-test','cesspool-conversion'];
-  return order.indexOf(a.data.slug) - order.indexOf(b.data.slug);
-});
+const featuredOrder = ['septic-pumping','title-5-inspection','system-replacement','emergency-service','perc-test','cesspool-conversion'];
+const featuredServices = allServices
+  .filter(s => featuredOrder.includes(s.data.slug))
+  .sort((a, b) => featuredOrder.indexOf(a.data.slug) - featuredOrder.indexOf(b.data.slug));
+const otherServices = allServices
+  .filter(s => !featuredOrder.includes(s.data.slug))
+  .sort((a, b) => a.data.name.localeCompare(b.data.name));
 
-const townsWithCount = allTowns.map(town => ({
-  ...town,
+const towns = allTowns.map(town => ({
+  slug: town.data.slug,
+  name: town.data.name,
+  hasLocalSepticRegs: town.data.hasLocalSepticRegs,
   contractorCount: allContractors.filter(c => c.data.townsServed.includes(town.data.slug)).length,
-})).sort((a, b) => a.data.name.localeCompare(b.data.name));
+})).sort((a, b) => a.name.localeCompare(b.name));
+
+const formatCost = (low?: number | null, high?: number | null) =>
+  low && high ? `$${low.toLocaleString()} to $${high.toLocaleString()}`
+  : low ? `From $${low.toLocaleString()}`
+  : high ? `Up to $${high.toLocaleString()}`
+  : '';
 
 const schema = [
   {
@@ -39,7 +47,7 @@ const schema = [
     '@type': 'Organization',
     name: '413Septic.com',
     url: 'https://413septic.com',
-    logo: 'https://413septic.com/your-logo.png',
+    logo: 'https://413septic.com/logo.svg',
     areaServed: {
       '@type': 'AdministrativeArea',
       name: 'Franklin County, MA',
@@ -54,98 +62,137 @@ const schema = [
   description="Find septic contractors, town septic regulations, and pumping reminders for Franklin County, MA. Built for rural homeowners across Western Massachusetts."
   schema={schema}
 >
-  <!-- Hero -->
-  <section class="bg-forest-700 text-white py-12 px-4">
-    <div class="max-w-4xl mx-auto text-center">
-      <h1 class="text-3xl md:text-5xl font-extrabold mb-4 leading-tight">
-        Septic Contractors &amp; Regulations for Franklin County, MA
-      </h1>
-      <p class="text-forest-100 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
-        Find local septic companies, look up your town's Title 5 rules, and get a free reminder when it's time to pump.
-      </p>
-      <div class="flex flex-col sm:flex-row justify-center gap-3">
-        <a href="/directory/" class="bg-white text-forest-800 hover:bg-earth-100 font-bold px-6 py-3 rounded-lg text-base transition-colors">
-          Find a Contractor
-        </a>
-        <a href="/towns/" class="bg-forest-600 hover:bg-forest-500 text-white border border-forest-400 font-bold px-6 py-3 rounded-lg text-base transition-colors">
-          Look Up Your Town
-        </a>
+
+  <!-- Start here -->
+  <section class="border-b border-earth-200 bg-white px-4 py-10 md:py-14">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-5 gap-8 md:gap-12 items-start">
+      <div class="md:col-span-3">
+        <p class="text-xs font-semibold uppercase tracking-widest text-forest-700 mb-3">Franklin County, Massachusetts</p>
+        <h1 class="text-3xl md:text-[2.6rem] font-bold text-gray-900 leading-tight mb-4">
+          Septic contractors and town rules for Franklin County, MA
+        </h1>
+        <p class="text-lg text-gray-600 max-w-xl">
+          Who to call, what your town requires beyond Title 5, and what the work usually costs, for all 26 towns in the county.
+        </p>
       </div>
+
+      <form id="finder" class="md:col-span-2 bg-earth-50 border border-earth-200 rounded-md p-5" action="/directory/">
+        <h2 class="text-lg font-semibold text-gray-900 mb-4" style="font-size:1.125rem;margin-bottom:1rem;">Find who to call</h2>
+        <label class="block text-sm font-medium text-gray-700 mb-1" for="finder-town">Your town</label>
+        <select id="finder-town" name="town" class="w-full border border-gray-300 rounded px-3 py-2 text-sm bg-white mb-4">
+          <option value="">Any town</option>
+          {towns.map(t => <option value={t.slug}>{t.name}</option>)}
+        </select>
+        <label class="block text-sm font-medium text-gray-700 mb-1" for="finder-service">What you need</label>
+        <select id="finder-service" name="service" class="w-full border border-gray-300 rounded px-3 py-2 text-sm bg-white mb-5">
+          <option value="">Not sure yet</option>
+          {featuredServices.map(s => <option value={s.data.slug}>{s.data.name}</option>)}
+          {otherServices.map(s => <option value={s.data.slug}>{s.data.name}</option>)}
+        </select>
+        <button type="submit" class="w-full bg-forest-700 hover:bg-forest-800 text-white font-semibold px-4 py-2.5 rounded text-sm transition-colors">
+          Show contractors
+        </button>
+        <p class="text-xs text-gray-500 mt-3" style="margin-bottom:0;">
+          Or go straight to <a href="/directory/" class="underline">the full directory</a>.
+        </p>
+      </form>
     </div>
   </section>
 
-  <!-- Pump Reminder CTA -->
-  <section class="bg-earth-50 border-b border-earth-200 py-10 px-4">
-    <div class="max-w-2xl mx-auto">
-      <PumpReminderForm />
-    </div>
-  </section>
-
-  <!-- Site intro -->
-  <section class="py-8 px-4 border-b border-gray-100">
-    <div class="max-w-3xl mx-auto">
-      <p class="text-gray-700">
-        413Septic.com helps Franklin County homeowners find septic contractors, check local regulations, and stay ahead of pumping, inspections, and repairs. Instead of digging through scattered Board of Health pages, you can use one local resource built around the towns, soils, and rural property realities that shape septic ownership in this part of Massachusetts.
+  <!-- Town map -->
+  <section class="px-4 py-12">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="font-bold text-gray-900 mb-1">Pick your town</h2>
+      <p class="text-gray-600 text-sm mb-6">
+        Each town page has its Board of Health details, any local septic rules, and the contractors who work there.
       </p>
-    </div>
-  </section>
 
-  <!-- Town Quick Nav -->
-  <section class="py-12 px-4">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl font-bold text-gray-800 mb-2">Septic Rules by Town</h2>
-      <p class="text-gray-500 text-sm mb-6">Franklin County, MA — 26 municipalities</p>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
-        {townsWithCount.map(town => (
-          <TownCard
-            name={town.data.name}
-            slug={town.data.slug}
-            hasMunicipalSewer={town.data.hasMunicipalSewer}
-            hasLocalSepticRegs={town.data.hasLocalSepticRegs}
-            healthServiceProvider={town.data.healthServiceProvider}
-            contractorCount={town.contractorCount}
-          />
+      <TownMap towns={towns} />
+
+      <ul class="mt-8 columns-2 sm:columns-3 md:columns-4 gap-x-8 text-sm">
+        {towns.map(t => (
+          <li class="py-1 break-inside-avoid flex items-baseline justify-between gap-2 border-b border-earth-100">
+            <a href={`/towns/${t.slug}/`} class="font-medium text-forest-700 hover:underline">{t.name}</a>
+            <span class="text-xs text-gray-500">{t.contractorCount}</span>
+          </li>
         ))}
-      </div>
+      </ul>
+      <p class="text-xs text-gray-500 mt-3">The number is how many listed contractors serve that town.</p>
     </div>
   </section>
 
-  <!-- Featured Services -->
-  {featuredServices.length > 0 && (
-    <section class="py-12 px-4 bg-white border-t border-gray-100">
-      <div class="max-w-6xl mx-auto">
-        <h2 class="text-2xl font-bold text-gray-800 mb-6">Common Septic Services</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-          {featuredServices.map(s => (
-            <ServiceCard
-              name={s.data.name}
-              slug={s.data.slug}
-              shortDescription={s.data.shortDescription}
-              costRangeLow={s.data.costRangeLow}
-              costRangeHigh={s.data.costRangeHigh}
-              frequency={s.data.frequency}
-              category={s.data.category}
-            />
-          ))}
-        </div>
-        <div class="mt-6 text-center">
-          <a href="/services/" class="text-forest-700 hover:text-forest-900 font-medium text-sm">View all 22 services →</a>
-        </div>
+  <!-- Services and costs -->
+  <section class="px-4 py-12 bg-white border-y border-earth-200">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="font-bold text-gray-900 mb-1">Common septic work and what it costs here</h2>
+      <p class="text-gray-600 text-sm mb-6">Typical price ranges for Franklin County. Your site and your town's rules can move a job outside these.</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="text-left text-xs uppercase tracking-wide text-gray-500 border-b border-earth-300">
+              <th class="py-2 pr-4 font-semibold">Service</th>
+              <th class="py-2 pr-4 font-semibold whitespace-nowrap">Typical cost</th>
+              <th class="py-2 font-semibold hidden sm:table-cell">How often</th>
+            </tr>
+          </thead>
+          <tbody>
+            {featuredServices.map(s => (
+              <tr class="border-b border-earth-100 align-top">
+                <td class="py-3 pr-4">
+                  <a href={`/services/${s.data.slug}/`} class="font-semibold text-forest-700 hover:underline">{s.data.name}</a>
+                  <div class="text-gray-600 mt-0.5 max-w-xl">{s.data.shortDescription}</div>
+                </td>
+                <td class="py-3 pr-4 whitespace-nowrap font-medium text-gray-800">{formatCost(s.data.costRangeLow, s.data.costRangeHigh)}</td>
+                <td class="py-3 text-gray-600 hidden sm:table-cell">{s.data.frequency}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
-    </section>
-  )}
-
-  <!-- About Teaser -->
-  <section class="py-12 px-4 bg-earth-50 border-t border-earth-200">
-    <div class="max-w-2xl mx-auto text-center">
-      <h2 class="text-xl font-bold text-gray-800 mb-3">Why This Site Exists</h2>
-      <p class="text-gray-600 mb-4">
-        I built 413Septic.com after spending hours trying to figure out my town's septic regulations
-        and couldn't find a single, reliable local resource. Every BOH website was different, half were
-        outdated, and there was no way to quickly find a contractor who actually serves rural Franklin County.
-        This is the site I needed.
+      <p class="mt-5 text-sm">
+        <a href="/services/" class="text-forest-700 font-medium hover:underline">All {allServices.length} services</a>
+        <span class="text-gray-400 mx-2">|</span>
+        <a href="/costs/" class="text-forest-700 font-medium hover:underline">Cost guides</a>
+        <span class="text-gray-400 mx-2">|</span>
+        <a href="/articles/ma-septic-tax-credit/" class="text-forest-700 font-medium hover:underline">The state septic tax credit</a>
       </p>
-      <a href="/about/" class="text-forest-700 hover:text-forest-900 font-medium text-sm">Read more about the site →</a>
     </div>
   </section>
+
+  <!-- Why this site exists -->
+  <section class="px-4 py-12">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-5 gap-8 md:gap-12">
+      <div class="md:col-span-3">
+        <h2 class="font-bold text-gray-900 mb-3">Why this site exists</h2>
+        <p class="text-gray-700">
+          I own a home with a septic system in western Massachusetts, and when I needed answers I couldn't find them in one place.
+          Every Board of Health page was different, some were years out of date, and it was hard to tell which contractors
+          actually come out to the hill towns.
+        </p>
+        <p class="text-gray-700">
+          I'm a web designer, not a septic professional, so nothing here replaces your Board of Health or a licensed installer.
+          What the site does is put the local rules, the usual costs and the contractors on one page for each town.
+        </p>
+        <p class="text-gray-700">
+          Listings are free. Details that haven't been confirmed with a business are marked that way, and if you spot something
+          wrong, <a href="/contact/" class="underline">tell me</a> and I'll fix it.
+        </p>
+        <p class="text-sm"><a href="/about/" class="text-forest-700 font-medium hover:underline">More about the site</a></p>
+      </div>
+      <div class="md:col-span-2">
+        <PumpReminderForm />
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    document.getElementById('finder').addEventListener('submit', function (e) {
+      var town = document.getElementById('finder-town').value;
+      var service = document.getElementById('finder-service').value;
+      if (town && !service) { e.preventDefault(); window.location.href = '/towns/' + town + '/'; }
+      else if (service && !town) { e.preventDefault(); window.location.href = '/services/' + service + '/'; }
+      else if (!town && !service) { e.preventDefault(); window.location.href = '/directory/'; }
+    });
+  </script>
+
 </BaseLayout>

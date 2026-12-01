@@ -13,7 +13,7 @@ bohMeetingSchedule: null
 healthServiceProvider: cphs
 hasLocalSepticRegs: true
 localRegsConfirmed: true
-localRegsSource: "CPHS / Conway Board of Health — confirmed local setback regulations on file"
+localRegsSource: "CPHS / Conway Board of Health - confirmed local setback regulations on file"
 watershedOverlay: false
 watershedDetails: null
 onlinePresenceQuality: limited
@@ -32,7 +32,7 @@ Conway is a rural Franklin County hilltowns community. The town has no municipal
 
 Conway's Board of Health is served by the **Franklin Regional Council of Governments (FRCOG) Cooperative Public Health Service (CPHS)**. The CPHS provides professional staff and a shared permitting infrastructure. However, Conway's local regulations are applied on top of the CPHS standard process.
 
-## Local Regulations — Stricter Than Title 5
+## Local Regulations - Stricter Than Title 5
 
 Conway has adopted local Board of Health regulations that include **specific setback requirements** more stringent than those found in Massachusetts Title 5. This means that when siting a new system or evaluating repair options, you must satisfy both state law and Conway's local rules.
 
