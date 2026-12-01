@@ -11,8 +11,8 @@ const { multiSourceVerified, lastVerified, status } = Astro.props;
 <div class="bg-gray-50 border border-gray-200 rounded-lg p-3 text-sm">
   <p class="font-semibold text-gray-700 mb-1">Listing Status</p>
   {multiSourceVerified
-    ? <p class="text-forest-700"><span class="font-medium">✓ Multi-source verified</span> — found in 3+ independent sources</p>
-    : <p class="text-gray-500">Single-source listing — not yet cross-verified</p>
+    ? <p class="text-forest-700"><span class="font-medium">✓ Details verified</span></p>
+    : <p class="text-gray-500">Listing details have not been confirmed with this business yet.</p>
   }
   <p class="text-gray-500 mt-1">
     Status: <span class={`font-medium ${status === 'active' ? 'text-forest-700' : status === 'possibly-closed' ? 'text-red-600' : 'text-amber-600'}`}>

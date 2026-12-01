@@ -1,14 +1,14 @@
 ---
 name: "Harris & Gray Excavating"
 slug: harris-and-gray-excavating
-tier: claimed
-location: "Deerfield"
+tier: free
+location: "Ashfield"
 county: franklin
 inCounty: true
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
+phone: "(413) 628-4771"
 website: null
 email: null
 services:
@@ -18,6 +18,7 @@ services:
   - septic-system-design
   - leach-field-repair
 townsServed:
+  - ashfield
   - deerfield
   - sunderland
   - whately
@@ -29,20 +30,20 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Harris & Gray Excavating is a Deerfield-based contractor focused on the design and installation side of septic work. They handle new system installations, full replacements, perc testing, system design, and leach field repair across eight Franklin County towns.
+  Harris & Gray Excavating & Concrete Foundations is based on Main Street in Ashfield and, according to its business listing, has worked in the Pioneer Valley for over 30 years. Its listed work includes trucking, bulldozing and excavation.
 
-  As an excavating-first operation, they're built for the heavy work - site prep, soil evaluation, and system construction - rather than routine maintenance. Homeowners planning a new build, an addition, or dealing with a failed system that needs full replacement will find them well-suited to the job.
+  The septic services and towns shown on this page have not been confirmed with the business. Call to ask what septic work they take on and whether they cover your town.
 photos: null
 emergencyService: false
 portableToilets: false
-soilEvaluator: true
-titleVInspector: true
+soilEvaluator: false
+titleVInspector: false
 specialties: null
 sources:
   - google-maps
   - yelp
   - title-v-board
-multiSourceVerified: true
+multiSourceVerified: false
 flagged: false
 flagNotes: null
 status: active

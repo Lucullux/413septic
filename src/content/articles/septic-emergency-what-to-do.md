@@ -10,7 +10,7 @@ relatedTowns: [greenfield, montague, deerfield, orange]
 relatedServices: [emergency-service, septic-pumping, line-jetting, leach-field-repair]
 relatedArticles: [signs-septic-system-failing, title-5-inspection-guide]
 publishDate: "2026-03-29"
-updatedDate: null
+updatedDate: "2026-12-01"
 hasFAQ: false
 showPumpReminderCTA: false
 showDirectoryCTA: true
@@ -44,12 +44,7 @@ In Franklin County, several contractors offer emergency septic service. When you
 - **Tell them if sewage has already surfaced inside or outside.** This affects both the urgency and the regulatory requirements.
 - **Give your address and access information.** Is the tank accessible? Is the driveway plowed if it's winter?
 
-Franklin County contractors with known emergency service availability include:
-
-- **Harris Septic** — serves Greenfield and surrounding towns
-- **River Valley Excavating** — Franklin and Hampshire County
-- **Complete Septic** — Franklin County
-- **Fletcher Sewer & Drain** — Franklin County drain and jetting service
+We haven't confirmed after-hours availability for individual contractors, so start with the [contractor directory](/directory/), call the pumping company closest to you, and ask directly whether they can come out now. If they can't, ask who they would call.
 
 Emergency service typically costs more than a standard pump-out — expect $500-$900 or more depending on timing (nights and weekends carry a premium). That said, don't delay calling to shop around. A backed-up system inside your home is a health hazard.
 

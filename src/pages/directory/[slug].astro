@@ -202,14 +202,14 @@ const schema = {
               <label class="block text-xs font-medium text-gray-700 mb-1">Service needed</label>
               <select name="service" class="w-full border border-gray-300 rounded px-3 py-2 text-sm bg-white">
                 <option value="">Select a service...</option>
-                {contractorServices.map(s => <option value={s.data.slug}>{s.data.name}</option>)}
+                {(contractorServices.length > 0 ? contractorServices : allServices).map(s => <option value={s.data.slug}>{s.data.name}</option>)}
               </select>
             </div>
             <div>
               <label class="block text-xs font-medium text-gray-700 mb-1">Your town</label>
               <select name="town" class="w-full border border-gray-300 rounded px-3 py-2 text-sm bg-white">
                 <option value="">Select a town...</option>
-                {contractorTowns.map(t => <option value={t.data.slug}>{t.data.name}</option>)}
+                {(contractorTowns.length > 0 ? contractorTowns : allTowns).map(t => <option value={t.data.slug}>{t.data.name}</option>)}
               </select>
             </div>
             <div>

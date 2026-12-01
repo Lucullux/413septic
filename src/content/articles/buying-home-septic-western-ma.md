@@ -10,7 +10,7 @@ relatedTowns: [deerfield, greenfield, montague, northfield, orange, sunderland]
 relatedServices: [title-5-inspection, septic-pumping, system-replacement, perc-test]
 relatedArticles: [title-5-inspection-guide, signs-septic-system-failing, ma-septic-tax-credit]
 publishDate: "2026-03-29"
-updatedDate: null
+updatedDate: "2026-12-01"
 hasFAQ: true
 faqItems:
   - question: "Can I buy a house with a failed Title 5 inspection?"
@@ -98,7 +98,7 @@ For a few hundred dollars, an independent inspection is worth every penny on a $
 
 ## The MA Septic Tax Credit
 
-If you buy a home and need to repair or replace the septic system, you may qualify for the Massachusetts Septic Repair Tax Credit — up to $6,000 total, spread over four years. This applies to primary residences where the system was found to be failing. See our full guide to the [MA Septic Tax Credit](/articles/ma-septic-tax-credit) for details on qualifying and claiming.
+If you buy a home and need to repair or replace a failed septic system, you may qualify for the Massachusetts septic tax credit: 60% of your costs, counting up to $30,000, for a maximum of $18,000 claimed at up to $4,000 a year. It applies to your principal residence. See our full guide to the [MA Septic Tax Credit](/articles/ma-septic-tax-credit/) for details on qualifying and claiming.
 
 ## Negotiating Based on Septic Condition
 

@@ -1,21 +1,21 @@
 ---
 name: "Fletcher Sewer & Drain"
 slug: fletcher-sewer-and-drain
-tier: claimed
-location: "Greenfield"
-county: franklin
-inCounty: true
+tier: free
+location: "Ludlow"
+county: hampden
+inCounty: false
 yearsInBusiness: null
 established: null
 owner: null
 phone: null
-website: null
+website: "https://www.fletcherseweranddrain.com"
 email: null
 services:
   - line-jetting
-  - pipe-repair
-  - emergency-service
   - septic-pumping
+  - title-5-inspection
+  - emergency-service
 townsServed:
   - greenfield
   - montague
@@ -27,9 +27,9 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Fletcher Sewer & Drain is Greenfield's go-to contractor for sewer and drain line work, offering hydro-jetting, pipe repair, emergency service, and septic pumping. Their 24/7 emergency availability makes them particularly valuable when a blockage or backup can't wait until Monday morning.
+  Fletcher Sewer & Drain is a family-owned drain and sewer company founded in 1985 that works across Western Massachusetts and northern Connecticut. Drain line cleaning, hydro-jetting and camera inspections are the core of the business, and they also offer septic tank pumping and Title 5 inspections.
 
-  Unlike many contractors on this list who focus primarily on system installation, Fletcher specializes in the line and drain side of the equation - making them the right call when the problem is a clog, a broken pipe, or a backed-up drain rather than the tank or leach field itself.
+  They are the right kind of company to call when the problem is a clog or a backed-up line instead of the tank or leach field. Their base is in Hampden County, so check that they cover your Franklin County town.
 photos: null
 emergencyService: true
 portableToilets: false
@@ -39,9 +39,9 @@ specialties: null
 sources:
   - google-maps
   - yelp
-multiSourceVerified: true
-flagged: false
-flagNotes: null
+multiSourceVerified: false
+flagged: true
+flagNotes: "Based in Hampden County. Franklin County coverage has not been confirmed - call before relying on this listing."
 status: active
 lastVerified: null
 ---

@@ -1,14 +1,14 @@
 ---
 name: "Bostley Sanitary Service, Inc."
 slug: bostley-sanitary-service
-tier: claimed
+tier: free
 location: "Colrain"
 county: franklin
 inCounty: true
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
+phone: "(413) 772-6531"
 website: null
 email: null
 services:
@@ -39,7 +39,7 @@ sources:
   - google-maps
   - yelp
   - local-referral
-multiSourceVerified: true
+multiSourceVerified: false
 flagged: false
 flagNotes: null
 status: active

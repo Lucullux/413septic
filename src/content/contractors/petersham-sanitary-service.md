@@ -3,13 +3,13 @@ name: "Petersham Sanitary Service"
 slug: petersham-sanitary-service
 tier: free
 location: "Petersham"
-county: hampshire
+county: worcester
 inCounty: false
 yearsInBusiness: null
 established: null
 owner: null
-phone: null
-website: null
+phone: "(978) 724-3434"
+website: "https://petershamsanitaryservice.com"
 email: null
 services:
   - septic-pumping
@@ -35,7 +35,7 @@ specialties: null
 sources:
   - google-maps
   - yelp
-multiSourceVerified: true
+multiSourceVerified: false
 flagged: false
 flagNotes: null
 status: active

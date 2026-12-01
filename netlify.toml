@@ -5,6 +5,31 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Listings removed in the December 2026 directory audit
+[[redirects]]
+  from = "/directory/river-valley-excavating/"
+  to = "/directory/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/directory/twilight-septic/"
+  to = "/directory/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/directory/harris-septic-services/"
+  to = "/directory/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/directory/robert-adair-septic-services/"
+  to = "/directory/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "http://413septic.com/*"
   to = "https://413septic.com/:splat"

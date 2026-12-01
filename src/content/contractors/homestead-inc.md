@@ -2,7 +2,7 @@
 name: "Homestead, Inc."
 slug: homestead-inc
 tier: free
-location: "Charlemont"
+location: "Ashfield"
 county: franklin
 inCounty: true
 yearsInBusiness: null
@@ -12,11 +12,9 @@ phone: null
 website: null
 email: null
 services:
-  - system-replacement
-  - new-system-installation
+  - title-5-inspection
+  - septic-system-design
   - perc-test
-  - leach-field-repair
-  - septic-pumping
 townsServed:
   - charlemont
   - colrain
@@ -29,14 +27,14 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Homestead, Inc. is a Charlemont-based contractor serving the upper Pioneer Valley with a range of septic services including new installations, full system replacements, perc testing, leach field repair, and routine pumping. Their location in Charlemont puts them squarely in the heart of the hill town corridor.
+  Homestead, Inc. is a Title 5 septic inspection and design company in Ashfield that has served Western Massachusetts for over 30 years. Their work is inspections, soil testing and system design, not pumping or excavation.
 
-  For homeowners in the more remote western towns of Franklin County who want a contractor actually based in the area rather than driving out from Greenfield, Homestead is a practical local option.
+  A failed system generally needs an engineered design approved by the Board of Health before an installer can start, so a design firm like Homestead is often the first call after a failed inspection.
 photos: null
 emergencyService: false
 portableToilets: false
 soilEvaluator: false
-titleVInspector: false
+titleVInspector: true
 specialties: null
 sources:
   - google-maps
