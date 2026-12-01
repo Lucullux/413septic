@@ -5,32 +5,51 @@ tier: free
 location: "Greenfield"
 county: franklin
 inCounty: true
-yearsInBusiness: null
-established: null
+yearsInBusiness: 97
+established: 1929
 owner: null
 phone: "(413) 774-2080"
-website: null
+website: "https://cddavenport.com"
 email: null
 services:
-  - septic-pumping
+  - new-system-installation
+  - system-replacement
 townsServed:
-  - greenfield
-  - colrain
-  - heath
-  - rowe
-  - charlemont
-  - hawley
+  - ashfield
+  - bernardston
   - buckland
+  - charlemont
+  - colrain
+  - conway
+  - deerfield
+  - erving
+  - gill
+  - greenfield
+  - hawley
+  - heath
+  - leverett
+  - leyden
+  - monroe
+  - montague
+  - new-salem
+  - northfield
+  - orange
+  - rowe
   - shelburne
+  - shutesbury
+  - sunderland
+  - warwick
+  - wendell
+  - whately
 licensedIn: []
 description: null
 longDescription: |
-  Clayton D. Davenport Trucking is based on Colrain Road in Greenfield. Public business listings carry the company under septic tanks and systems, and it also runs trucking and crane services.
+  Clayton D. Davenport Trucking is a Greenfield contractor on Colrain Road that has been in business since 1929. The company installs Title 5 septic systems alongside excavation and site work, land development, crane service, trucking and dumpster service.
 
-  The services and towns shown on this page have not been confirmed with the business, so call to check what septic work they take on and whether they cover your town.
+  They describe their service area as Western Massachusetts. Their site does not list pumping or inspections, so call to confirm the specific septic work you need.
 photos: null
 emergencyService: false
-portableToilets: true
+portableToilets: false
 soilEvaluator: false
 titleVInspector: false
 specialties: null

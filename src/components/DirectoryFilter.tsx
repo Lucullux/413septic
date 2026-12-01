@@ -75,7 +75,7 @@ function ContractorCard({ c }: { c: Contractor }) {
           <a href={`/directory/${c.slug}/`} style={{ fontSize: '17px', fontWeight: 700, color: '#28572a', textDecoration: 'none' }}>
             {c.name}
           </a>
-          <div style={{ fontSize: '13px', color: '#6b7280', marginTop: '2px' }}>{c.location}, MA</div>
+          <div style={{ fontSize: '13px', color: '#6b7280', marginTop: '2px' }}>{c.location.includes(',') ? c.location : `${c.location}, MA`}</div>
         </div>
       </div>
 

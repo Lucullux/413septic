@@ -13,8 +13,6 @@ website: null
 email: null
 services:
   - septic-pumping
-  - title-5-inspection
-  - effluent-filter-cleaning
 townsServed:
   - greenfield
   - montague

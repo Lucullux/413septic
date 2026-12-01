@@ -5,17 +5,20 @@ tier: free
 location: "Hadley"
 county: hampshire
 inCounty: false
-yearsInBusiness: null
-established: null
+yearsInBusiness: 76
+established: 1950
 owner: null
-phone: "(413) 259-8170"
-website: null
+phone: "(413) 549-5396"
+website: "https://karlssitework.com"
 email: null
 services:
-  - system-replacement
   - new-system-installation
-  - leach-field-repair
-  - perc-test
+  - mound-system
+  - septic-pumping
+  - septic-system-design
+  - septic-inspection
+  - pipe-repair
+  - emergency-service
 townsServed:
   - ashfield
   - bernardston
@@ -46,11 +49,11 @@ townsServed:
 licensedIn: []
 description: null
 longDescription: |
-  Karl's Excavating Inc. is a locally owned, family-operated excavation company on River Drive in Hadley that has been in business for over 50 years and serves Hampshire and Franklin Counties.
+  Karl's Excavating is a family-owned site work company on River Drive in Hadley that has served the Pioneer Valley since 1950. Their septic work covers system installation, including drywells, leach galleys, tight tanks, pressure systems, raised systems and infiltrator systems, plus septic pumping, repairs, and design and inspection.
 
-  Public business directories list them under septic tanks and systems. The specific septic services shown on this page have not been confirmed with the business, so ask about your project when you call.
+  They are certified to install Presby and Geo-Flow systems and offer 24-hour emergency service. They also handle water lines, sewer lines and drainage work.
 photos: null
-emergencyService: false
+emergencyService: true
 portableToilets: false
 soilEvaluator: false
 titleVInspector: false
@@ -59,7 +62,7 @@ sources:
   - google-maps
 multiSourceVerified: false
 flagged: false
-flagNotes: "Based in Hadley (Hampshire County). Their business listing says they serve Hampshire and Franklin Counties."
+flagNotes: "Based in Hadley (Hampshire County). They describe their service area as the Pioneer Valley, and their business listing says Hampshire and Franklin Counties."
 status: active
 lastVerified: null
 ---

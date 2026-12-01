@@ -50,7 +50,7 @@ const serviceLabels: Record<string, string> = {
   <div class="flex items-start justify-between gap-2">
     <div>
       <a href={`/directory/${slug}/`} class="text-lg font-bold text-forest-700 hover:text-forest-900 hover:underline leading-tight block">{name}</a>
-      <p class="text-sm text-gray-500 mt-0.5">{location}, MA</p>
+      <p class="text-sm text-gray-500 mt-0.5">{location.includes(',') ? location : `${location}, MA`}</p>
     </div>
     <div class="flex flex-col items-end gap-1 shrink-0">
       {tier === 'featured' && <span class="bg-accent-500 text-white text-xs font-bold px-2 py-0.5 rounded uppercase tracking-wide">Featured</span>}
